@@ -181,10 +181,22 @@ Records are on-field results; Alabama's official record excludes wins later vaca
 </html>
 """
 
+# Sitemap <lastmod> is the day each page's content last changed, tracked by a content hash in data/page_dates.json.
+# (It used to be the date of the page's last game, e.g. 1902 for early opponents, which told Google those pages never change.)
+import hashlib
+DATES_FILE = os.path.join(ROOT, "data/page_dates.json")
+PAGE_DATES = json.load(open(DATES_FILE)) if os.path.exists(DATES_FILE) else {}
+TODAY = datetime.date.today().isoformat()
+def touch(path, text):
+    h = hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+    if PAGE_DATES.get(path, [None])[0] != h:
+        PAGE_DATES[path] = [h, TODAY]
+
 def write(path, text):
     full = os.path.join(ROOT, path.strip("/"), "index.html")
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w").write(text)
+    touch(path, text)
 
 FLAG = {1: " †", 2: " ‡"}
 FLAG_NOTE = '<p class="note">† Result disputed between sources. ‡ Result not independently verified.</p>'
@@ -228,6 +240,23 @@ def story_cards(sts):
 # ---------- opponent pages ----------
 OPP = {}
 for g in G: OPP.setdefault(g["opp"], []).append(g)
+for gs_ in OPP.values(): gs_.sort(key=lambda g: g["d"])
+BY_SEASON = {}
+for g in G: BY_SEASON.setdefault(g["s"], []).append(g)
+for gs_ in BY_SEASON.values(): gs_.sort(key=lambda g: g["d"])
+FIRST_YEAR = {o: gs_[0]["s"] for o, gs_ in OPP.items()}
+def coach_years(c):
+    ys = sorted(y for y, S_ in SEASONS.items() if S_["coach"] == c and y in BY_SEASON)
+    runs, start = [], None
+    for i, y in enumerate(ys):
+        if start is None: start = y
+        if i + 1 == len(ys) or ys[i + 1] != y + 1:
+            runs.append(str(start) if start == y else f"{start}–{y}"); start = None
+    return ys, ", ".join(runs)
+def season_line(y):
+    S_ = SEASONS[y]
+    return (f'<a href="/seasons/{y}/">{y}</a>: Alabama went {rec(S_["w"], S_["l"], S_["t"])} under {E(S_["coach"])}' +
+            (" and claimed the national championship" if y in TITLES else "") + ".")
 for opp, gs in OPP.items():
     gs.sort(key=lambda g: g["d"])
     w, l, t = wl(gs); n = len(gs)
@@ -273,6 +302,20 @@ for opp, gs in OPP.items():
         body = '<a class="cta" href="/iron-bowl/">The Iron Bowl: history and greatest games</a>' + body
     body += story_cards(STORY_BY_OPP.get(opp, []))
     body += f"<h2>Every game</h2>" + game_table(list(reversed(gs)), False, show_season=True, show_coach=True)
+    if n <= 3:
+        ctx = []
+        for y in sorted({g["s"] for g in gs}):
+            others = [o for o in dict.fromkeys(g["opp"] for g in BY_SEASON[y]) if o != opp]
+            ctx.append(f"<p>{season_line(y)}" + (" Other opponents that season: " + ", ".join(
+                f'<a href="/vs/{slug(o)}/">{E(o)}</a>' for o in others) + "." if others else "") + "</p>")
+        body += f"<h2>{'The season' if len(ctx) == 1 else 'The seasons'} around {'this game' if n == 1 else 'these games'}</h2>" + "".join(ctx)
+    if n <= 5:
+        dec = FIRST_YEAR[opp] // 10 * 10
+        mates = sorted((o for o in OPP if o != opp and FIRST_YEAR[o] // 10 * 10 == dec), key=lambda o: (-len(OPP[o]), o))[:15]
+        if mates:
+            body += (f"<h2>Other opponents Alabama first played in the {dec}s</h2><div class=\"grid\">" + "".join(
+                f'<a href="/vs/{slug(o)}/">{E(o)}<small>{rec(*wl(OPP[o]))} · {len(OPP[o])} game{"s" if len(OPP[o]) > 1 else ""}</small></a>'
+                for o in mates) + "</div>")
     body += '<a class="cta" href="/vs/">All Alabama opponents</a>'
     path = f"/vs/{slug(opp)}/"
     title = f"Alabama vs. {opp} All-Time Series Record ({rec(w, l, t)}) | The Crimson Ledger"
@@ -428,6 +471,20 @@ for i, y in enumerate(years):
             for g in post_games) + "</div>"
     body += story_cards(STORY_BY_SEASON.get(y, []))
     body += "<h2>Schedule and results</h2>" + game_table(gs, True)
+    sopps = list(dict.fromkeys(g["opp"] for g in gs))
+    body += ("<h2>All-time series with this season's opponents</h2><div class=\"tbl\"><table><thead><tr><th>Opponent</th>"
+             "<th class=\"num\">Games</th><th class=\"num\">Record</th><th class=\"num\">Since</th></tr></thead><tbody>" + "".join(
+             f'<tr><td><a href="/vs/{slug(o)}/">{E(o)}</a></td><td class="num">{len(OPP[o])}</td><td class="num">{rec(*wl(OPP[o]))}</td><td class="num">{FIRST_YEAR[o]}</td></tr>'
+             for o in sopps) + "</tbody></table></div>")
+    dec = y // 10 * 10
+    dys = [x for x in years if x // 10 * 10 == dec]
+    dgs = [g for x in dys for g in BY_SEASON[x]]
+    cys, cspan_ = coach_years(s["coach"])
+    cw_ = sum(SEASONS[x]["w"] for x in cys); cl_ = sum(SEASONS[x]["l"] for x in cys); ct_ = sum(SEASONS[x]["t"] for x in cys)
+    body += (f"<h2>The {dec}s and the coach</h2><p>Across the {dec}s, Alabama went {rec(*wl(dgs))} on the field in {len(dys)} season{'s' if len(dys) > 1 else ''}: " +
+             ", ".join(f'<a href="/seasons/{x}/">{x}</a>' + (" ★" if x in TITLES else "") for x in dys) + ".</p>" +
+             f'<p>{E(s["coach"])} coached Alabama in {cspan_}' + (f", going {rec(cw_, cl_, ct_)} across {len(cys)} seasons" if len(cys) > 1 else "") +
+             '. <a href="/coaches/">Every Alabama head coach</a>.</p>')
     if live:
         played = {g["d"] for g in gs}
         up = [x for x in SCHED if x[0] not in played and x[0] > gs[-1]["d"]]
@@ -848,9 +905,12 @@ print("views games, records")
 
 # ---------- sitemap + robots ----------
 today = datetime.date.today().isoformat()
+touch("/", open(os.path.join(ROOT, "index.html")).read())
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-      f"<url><loc>{SITE}/</loc><lastmod>{today}</lastmod></url>"]
-sm += [f"<url><loc>{SITE}{p}</loc><lastmod>{d}</lastmod></url>" for p, d in urls]
+      f"<url><loc>{SITE}/</loc><lastmod>{PAGE_DATES['/'][1]}</lastmod></url>"]
+sm += [f"<url><loc>{SITE}{p}</loc><lastmod>{PAGE_DATES.get(p, [None, d])[1]}</lastmod></url>" for p, d in urls]
+live = {"/"} | {p for p, _ in urls}
+json.dump({k: v for k, v in sorted(PAGE_DATES.items()) if k in live}, open(DATES_FILE, "w"), indent=0)
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
 open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
