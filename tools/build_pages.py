@@ -2,7 +2,8 @@
 
 Usage (from the repo root): python3 -I tools/build_pages.py
 Reads data/allgames.json plus the season table (SCSV) and titles from tools/page-source.html,
-data/stories.json and data/records.json, and writes vs/, seasons/, stories/, players/, trivia/, coaches/, sitemap.xml and robots.txt.
+data/stories.json and data/records.json, and writes vs/, seasons/, stories/, players/, trivia/, coaches/ (hub plus one page per
+coach with 2+ seasons), bowls/, national-championships/, sec-championships/, on-this-day/, sitemap.xml and robots.txt.
 It also makes games/ and records/ from the built index.html (same page, other sections shown), so run it
 AFTER build_site.py has refreshed index.html. Run it after every weekly update.
 """
@@ -26,6 +27,36 @@ TITLES = {int(y) for y in re.findall(r"\[(\d{4}),\"[A-Za-z]+\"\]", re.search(r"c
 G = [dict(d=g[0], s=g[1], opp=g[2], loc=g[3], res=g[4], a=g[5], o=g[6], conf=bool(g[7]), note=g[8], city=g[9], flag=g[10]) for g in games]
 for g in G:
     g["coach"] = SEASONS.get(g["s"], {}).get("coach", "")
+NICK = json.loads(re.search(r"const NICK=(\{.*?\});", src).group(1))
+
+# ---------- postseason helpers: bowls, playoff rounds, title games, conference titles ----------
+# Bowls that changed names count as one bowl (checked against each bowl's own history, Dec 2026).
+BOWL_LINEAGE = {"Hall of Fame Bowl": "ReliaQuest Bowl", "Outback Bowl": "ReliaQuest Bowl", "Capital One Bowl": "Citrus Bowl"}
+BOWL_FORMER = {"ReliaQuest Bowl": "Played in Tampa. It was called the Hall of Fame Bowl from 1986 to 1995 and the Outback Bowl from 1996 to 2022.",
+               "Citrus Bowl": "Played in Orlando. It was called the Florida Citrus Bowl from 1983 to 2002 and the Capital One Bowl from 2003 to 2014."}
+TITLE_GAMES = {"BCS Championship", "College Football Playoff Championship"}
+def bowl_of(g): return BOWL_LINEAGE.get(g["note"], g["note"]) if g["note"].endswith(" Bowl") else None
+def is_bowl_game(g): return bool(bowl_of(g)) or g["note"] in TITLE_GAMES   # campus playoff games are not bowls
+ROUND = {}   # date -> playoff round, from the season table's postseason text, e.g. "W Cotton (CFP semi)"
+for y_, S_ in SEASONS.items():
+    for seg in S_["post"].split(";"):
+        m = re.match(r"\s*[WLT] (.+?) \((CFP [^)]+)\)", seg)
+        if m:
+            for g in G:
+                if g["s"] == y_ and g["note"] in (m.group(1) + " Bowl", m.group(1)):
+                    ROUND[g["d"]] = {"CFP semi": "CFP semifinal", "CFP QF": "CFP quarterfinal"}.get(m.group(2), m.group(2))
+for g in G:
+    if g["note"] == "College Football Playoff": ROUND[g["d"]] = "CFP first round"
+    if g["note"] == "College Football Playoff Championship": ROUND[g["d"]] = "CFP title game"
+def is_cfp(g): return g["d"] in ROUND
+TITLES |= {g["s"] for g in G if g["note"] in TITLE_GAMES and g["res"] == "W"}
+# SEC titles before the title game began in 1992 (decided by standings); since then, a win in the SEC Championship Game.
+SEC_TITLES_STANDINGS = [1933, 1934, 1937, 1945, 1953, 1961, 1964, 1965, 1966, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1981, 1989]
+SEC_TITLES = sorted(set(SEC_TITLES_STANDINGS) | {g["s"] for g in G if g["note"] == "SEC Championship" and g["res"] == "W"})
+_cseasons = {}
+for y_, S_ in SEASONS.items():
+    if any(g["s"] == y_ for g in G): _cseasons[S_["coach"]] = _cseasons.get(S_["coach"], 0) + 1
+COACH_PAGES = {c for c, k in _cseasons.items() if k >= 2}   # one-season coaches are covered by their season page
 
 def slug(o):
     o = o.lower().replace("&", "and")
@@ -46,7 +77,7 @@ def wl(gs):
 NAV_HTML = re.search(r"<!--SITENAV:START-->\n(.*?)<!--SITENAV:END-->", src, re.S).group(1)
 NAV_CSS = re.search(r"/\* SITENAV-CSS:START.*?\*/\n(.*?)/\* SITENAV-CSS:END \*/", src, re.S).group(1)
 NAV_JS = '<script>document.addEventListener("click",e=>{document.querySelectorAll(".snm[open]").forEach(d=>{if(!d.contains(e.target))d.open=false})})</script>'
-SECTIONS = ["/games/", "/stories/", "/players/", "/trivia/", "/vs/", "/seasons/", "/records/", "/coaches/"]
+SECTIONS = ["/games/", "/stories/", "/players/", "/trivia/", "/vs/", "/seasons/", "/records/", "/coaches/", "/bowls/", "/national-championships/", "/on-this-day/"]
 def nav_for(path):
     cur = next((x for x in SECTIONS if path.startswith(x)), None)
     h = NAV_HTML
@@ -205,6 +236,24 @@ def story_link(g):
     st = STORY_BY_GAME.get(g["d"])
     return f'{" · " if g["note"] or g["conf"] else ""}<a href="/stories/{st["slug"]}/">Read the story</a>' if st else ""
 
+def coach_url(c): return f"/coaches/{slug(c)}/"
+def coach_link(c): return f'<a href="{coach_url(c)}">{E(c)}</a>' if c in COACH_PAGES else E(c)
+BOWL_PAGE_MIN = 2   # a bowl gets its own page once Alabama has played in it this many times
+BOWL_N = {}
+for g in G:
+    if bowl_of(g): BOWL_N[bowl_of(g)] = BOWL_N.get(bowl_of(g), 0) + 1
+def bowl_url(b): return f"/bowls/{slug(b)}/" if BOWL_N.get(b, 0) >= BOWL_PAGE_MIN else None
+def note_html(g):
+    n = g["note"]
+    if not n: return ""
+    b = bowl_of(g)
+    u = bowl_url(b) if b else ("/national-championships/" if n in TITLE_GAMES else "/sec-championships/" if n == "SEC Championship" else
+                               "/bowls/#playoff" if n == "College Football Playoff" else None)
+    h = f'<a href="{u}">{E(n)}</a>' if u else E(n)
+    if g["d"] in ROUND and ROUND[g["d"]] not in ("CFP title game", "CFP first round"): h += f" ({E(ROUND[g['d']])})"
+    elif g["d"] in ROUND and n == "College Football Playoff": h += " (first round)"
+    return h
+
 def game_table(gs, show_opp, show_season=False, show_coach=False):
     head = "<tr><th>Date</th>" + ("<th>Opponent</th>" if show_opp else "") + "<th>Site</th><th>Result</th><th class=\"num\">Score</th>" + \
            ("<th>Coach</th>" if show_coach else "") + "<th>Notes</th></tr>"
@@ -212,10 +261,10 @@ def game_table(gs, show_opp, show_season=False, show_coach=False):
     for g in gs:
         opp = f'<td><a href="/vs/{slug(g["opp"])}/">{E(g["opp"])}</a></td>' if show_opp else ""
         date = f'<a href="/seasons/{g["s"]}/">{fdate(g["d"])}</a>' if show_season else fdate(g["d"])
-        notes = ", ".join(x for x in [g["note"], "Conference game" if g["conf"] and not g["note"] else ""] if x)
-        coach = f"<td>{E(g['coach'])}</td>" if show_coach else ""
+        notes = note_html(g) or ("Conference game" if g["conf"] else "")
+        coach = f"<td>{coach_link(g['coach'])}</td>" if show_coach else ""
         rows.append(f'<tr><td>{date}</td>{opp}<td>{E(site_txt(g))}</td><td class="{g["res"]}">{g["res"]}</td>'
-                    f'<td class="num">{score(g)}{FLAG.get(g["flag"], "")}</td>{coach}<td class="wrap-ok">{E(notes)}{story_link(g)}</td></tr>')
+                    f'<td class="num">{score(g)}{FLAG.get(g["flag"], "")}</td>{coach}<td class="wrap-ok">{notes}{story_link(g)}</td></tr>')
     note = FLAG_NOTE if any(g["flag"] for g in gs) else ""
     return f'<div class="tbl"><table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>{note}'
 
@@ -292,7 +341,7 @@ for opp, gs in OPP.items():
     pc = {}
     for g in gs:
         if g["coach"]: pc.setdefault(g["coach"], []).append(g)
-    coach_rows = "".join(f"<tr><td>{E(c)}</td><td class=\"num\">{len(v)}</td><td class=\"num\">{rec(*wl(v))}</td></tr>"
+    coach_rows = "".join(f"<tr><td>{coach_link(c)}</td><td class=\"num\">{len(v)}</td><td class=\"num\">{rec(*wl(v))}</td></tr>"
                          for c, v in sorted(pc.items(), key=lambda kv: kv[1][0]["d"]))
     body = ('<h2>Series at a glance</h2><div class="facts">' +
             "".join(f'<div class="fact"><span>{E(k)}</span>{E(v)}</div>' for k, v in facts) + "</div>")
@@ -483,7 +532,7 @@ for i, y in enumerate(years):
     cw_ = sum(SEASONS[x]["w"] for x in cys); cl_ = sum(SEASONS[x]["l"] for x in cys); ct_ = sum(SEASONS[x]["t"] for x in cys)
     body += (f"<h2>The {dec}s and the coach</h2><p>Across the {dec}s, Alabama went {rec(*wl(dgs))} on the field in {len(dys)} season{'s' if len(dys) > 1 else ''}: " +
              ", ".join(f'<a href="/seasons/{x}/">{x}</a>' + (" ★" if x in TITLES else "") for x in dys) + ".</p>" +
-             f'<p>{E(s["coach"])} coached Alabama in {cspan_}' + (f", going {rec(cw_, cl_, ct_)} across {len(cys)} seasons" if len(cys) > 1 else "") +
+             f'<p>{coach_link(s["coach"])} coached Alabama in {cspan_}' + (f", going {rec(cw_, cl_, ct_)} across {len(cys)} seasons" if len(cys) > 1 else "") +
              '. <a href="/coaches/">Every Alabama head coach</a>.</p>')
     if live:
         played = {g["d"] for g in gs}
@@ -560,13 +609,14 @@ for y in years:
     S_ = SEASONS[y]; c = CO.setdefault(S_["coach"], dict(n=S_["coach"], a=y, b=y, k=0, w=0, l=0, t=0, ti=0))
     c["b"] = y; c["k"] += 1; c["w"] += S_["w"]; c["l"] += S_["l"]; c["t"] += S_["t"]; c["ti"] += y in TITLES
 def cspan(c): return str(c["a"]) if c["a"] == c["b"] else f"{c['a']}–{c['b']}"
+def coach_href(c): return coach_url(c["n"]) if c["n"] in COACH_PAGES else f"/seasons/{c['a']}/"
 crow = "".join(
-    f'<tr><td class="num">{i}</td><td class="wrap-ok"><a href="/seasons/{c["a"]}/">{E(c["n"])}</a><small class="sub">{cspan(c)} · {c["k"]} season{"s" if c["k"] > 1 else ""}</small></td>'
+    f'<tr><td class="num">{i}</td><td class="wrap-ok"><a href="{coach_href(c)}">{E(c["n"])}</a><small class="sub">{cspan(c)} · {c["k"]} season{"s" if c["k"] > 1 else ""}</small></td>'
     f'<td class="num">{rec(c["w"], c["l"], c["t"])}</td><td class="num">{pf(pct(c["w"], c["l"], c["t"]))}</td><td class="num">{c["ti"] or "—"}</td></tr>'
     for i, c in enumerate(sorted(CO.values(), key=lambda c: (-c["w"], c["a"])), 1))
 cbody = ('<h2>Every head coach, by wins</h2><div class="tbl ctbl"><table><thead><tr><th class="num">#</th><th>Coach</th><th class="num">Record</th><th class="num">Pct</th><th class="num">Titles</th></tr></thead>'
          f'<tbody>{crow}</tbody></table></div>'
-         '<p class="note">Computed from the season-by-season records on this site (on-field results). Each name links to that coach\'s first season. '
+         '<p class="note">Computed from the season-by-season records on this site (on-field results). Names link to each coach\'s page; one-season coaches link to that season. '
          'Eli Abbott coached two separate stints (1893–1895 and 1902).</p>')
 write("/coaches/", page("/coaches/", "Every Alabama Football Head Coach: Records and Titles | The Crimson Ledger",
       f"All {len(CO)} Alabama football head coaches since 1892, with years, seasons, record, winning percentage and national titles.",
@@ -881,6 +931,316 @@ write("/trivia/", page("/trivia/", "Alabama Football Trivia: The Daily 10 | The 
       [], tbody))
 urls.append(("/trivia/", datetime.date.today().isoformat()))
 print(f"trivia {len(TQ)} questions: {cats}")
+
+# ---------- shared bits for the bowl, championship, coach and on-this-day pages ----------
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+RES_WORD = {"W": "win", "L": "loss", "T": "tie"}
+def plural(n, word, pl=None): return f"{n} {word if n == 1 else (pl or word + 's')}"
+def opp_a(o): return f'<a href="/vs/{slug(o)}/">{E(o)}</a>'
+def game_line(g):   # "a 14–7 win over Penn State"
+    return f'a {score(g)} {RES_WORD[g["res"]]} {({"W": "over", "L": "to", "T": "with"})[g["res"]]} {opp_a(g["opp"])}'
+def story_a(g):
+    st = STORY_BY_GAME.get(g["d"])
+    return f'<a href="/stories/{st["slug"]}/">Read the story</a>' if st else ""
+def extras(g, with_note=False):   # playoff round, landmark nickname, story link
+    parts = ([note_html(g)] if with_note and g["note"] else []) + \
+            ([E(ROUND[g["d"]])] if g["d"] in ROUND and not with_note else []) + \
+            ([f"<i>{E(NICK[g['d']])}</i>"] if g["d"] in NICK else []) + ([story_a(g)] if story_a(g) else [])
+    return " · ".join(p for p in parts if p)
+def biggest_win(gs):
+    ws = [g for g in gs if g["res"] == "W"]
+    return max(ws, key=lambda g: (g["a"] - g["o"], g["d"])) if ws else None
+def biggest_loss(gs):
+    ls = [g for g in gs if g["res"] == "L"]
+    return max(ls, key=lambda g: (g["o"] - g["a"], g["d"])) if ls else None
+def fact_html(facts): return '<div class="facts">' + "".join(f'<div class="fact"><span>{E(k)}</span>{v}</div>' for k, v in facts) + "</div>" if facts else ""
+def tbl(head, rows):   # a header starting with "#" is a number column
+    th = "".join(f'<th class="num">{h[1:]}</th>' if h.startswith("#") else f"<th>{h}</th>" for h in head)
+    return f'<div class="tbl"><table><thead><tr>{th}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+def yr_cell(g):   # game year linked to its season page; January games note the season they belong to
+    y = g["d"][:4]
+    return f'<a href="/seasons/{g["s"]}/">{y}</a>' + (f'<small class="sub">{g["s"]} season</small>' if int(y) != g["s"] else "")
+def conf_rec(y):
+    S_ = SEASONS[y]
+    try: return rec(int(S_["cw"]), int(S_["cl"]), int(S_["ct"] or 0))
+    except ValueError: return "—"
+
+# ---------- bowls ----------
+BG = sorted([g for g in G if is_bowl_game(g)], key=lambda g: g["d"])
+PO = sorted([g for g in G if is_cfp(g)], key=lambda g: g["d"])
+TGS = sorted([g for g in G if g["note"] in TITLE_GAMES], key=lambda g: g["d"])
+BY_BOWL = {}
+for g in BG: BY_BOWL.setdefault(bowl_of(g) or "National title games", []).append(g)
+BOWL_ORDER = sorted(BY_BOWL.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+REAL_BOWLS = [b for b, _ in BOWL_ORDER if b != "National title games"]
+if BG:
+    bw, bl, bt = wl(BG)
+    def bowl_name_link(b):
+        u = bowl_url(b) or ("/national-championships/" if b == "National title games" else None)
+        return f'<a href="{u}">{E(b)}</a>' if u else E(b)
+    body = "<h2>By bowl</h2>" + tbl(["Bowl", "#Games", "#Record", "#First", "#Latest"], [
+        f'<tr><td>{bowl_name_link(b)}</td><td class="num">{len(gs)}</td><td class="num">{rec(*wl(gs))}</td><td class="num">{gs[0]["d"][:4]}</td><td class="num">{gs[-1]["d"][:4]}</td></tr>'
+        for b, gs in BOWL_ORDER])
+    body += ('<p class="note">Years are when each game was played. Renamed bowls count as one: the Hall of Fame and Outback Bowls are the ReliaQuest Bowl, '
+             'and the Capital One Bowl is the Citrus Bowl. National title games are the BCS and College Football Playoff championship games.</p>')
+    bc = {}
+    for g in BG: bc.setdefault(g["coach"], []).append(g)
+    body += "<h2>By coach</h2>" + tbl(["Coach", "#Bowl games", "#Record"], [
+        f'<tr><td>{coach_link(c)}</td><td class="num">{len(v)}</td><td class="num">{rec(*wl(v))}</td></tr>'
+        for c, v in sorted(bc.items(), key=lambda kv: (-len(kv[1]), kv[1][0]["d"]))])
+    if PO:
+        body += (f'<h2 id="playoff">College Football Playoff</h2><p>Alabama is {rec(*wl(PO))} in College Football Playoff games, which began with the 2014 season. '
+                 'Semifinals and quarterfinals are played in the major bowls; first-round games are played on campus and are not counted as bowl games.</p>' +
+                 game_table(list(reversed(PO)), True, show_season=True))
+    bo = {}
+    for g in BG: bo.setdefault(g["opp"], []).append(g)
+    freq = sorted(((o, v) for o, v in bo.items() if len(v) >= 3), key=lambda kv: (-len(kv[1]), kv[0]))
+    if freq:
+        body += ("<h2>Most frequent bowl opponents</h2><div class=\"grid\">" + "".join(
+            f'<a href="/vs/{slug(o)}/">{E(o)}<small>{rec(*wl(v))} · {len(v)} bowl games</small></a>' for o, v in freq) + "</div>")
+    body += "<h2>Every bowl game</h2>" + game_table(list(reversed(BG)), True, show_season=True, show_coach=True)
+    body += '<p class="note">Includes the BCS and College Football Playoff national title games. Records are on-field results.</p>'
+    lede = (f"Alabama has played in {len(BG)} bowl games, an NCAA record, and is {rec(bw, bl, bt)} in them. The first was the {E(BG[0]['note'])} "
+            f"on {fdate(BG[0]['d'])}, and the most recent was the {E(BG[-1]['note'])} on {fdate(BG[-1]['d'])}.")
+    write("/bowls/", page("/bowls/", "Alabama Bowl History: Every Bowl Game and Record | The Crimson Ledger",
+          f"Alabama's record in all {len(BG)} of its bowl games since the 1926 Rose Bowl, by bowl, coach and opponent, plus every College Football Playoff game.",
+          [("Home", "/")], "Alabama Bowl History", lede,
+          [("Bowl games", len(BG)), ("Record", rec(bw, bl, bt)), ("Bowl wins", bw), ("Different bowls", len(REAL_BOWLS))], body))
+    urls.append(("/bowls/", BG[-1]["d"]))
+
+    for b, gs in BY_BOWL.items():
+        u = bowl_url(b)
+        if not u: continue
+        n = len(gs); last = gs[-1]
+        cities = {}
+        for g in gs: cities[g["city"]] = cities.get(g["city"], 0) + 1
+        home_city = max(cities, key=cities.get)
+        def where(g): return f"Played in {E(g['city'])}" if g["city"] and g["city"] != home_city else ""
+        rows = [f'<tr><td><a href="/seasons/{g["s"]}/">{g["d"][:4]} {E(g["note"])}</a></td><td>{opp_a(g["opp"])}</td>'
+                f'<td class="{g["res"]}">{g["res"]}</td><td class="num">{score(g)}</td><td>{coach_link(g["coach"])}</td>'
+                f'<td class="wrap-ok">{" · ".join(x for x in [extras(g), where(g)] if x)}</td></tr>' for g in reversed(gs)]
+        body = "<h2>Every appearance</h2>" + tbl(["Game", "Opponent", "Result", "#Score", "Coach", "Notes"], rows)
+        if home_city: body += f'<p class="note">Played in {E(home_city)} unless noted.</p>'
+        facts = []
+        bw_, bl_ = biggest_win(gs), biggest_loss(gs)
+        if bw_: facts.append(("Biggest win", f'{score(bw_)} over {opp_a(bw_["opp"])}, {bw_["d"][:4]}'))
+        if bl_: facts.append(("Biggest loss", f'{score(bl_)} to {opp_a(bl_["opp"])}, {bl_["d"][:4]}'))
+        facts.append(("Points scored", f'Alabama {sum(g["a"] for g in gs)}, opponents {sum(g["o"] for g in gs)}'))
+        oc = {}
+        for g in gs: oc.setdefault(g["opp"], []).append(g)
+        rep_ = [(o, v) for o, v in oc.items() if len(v) > 1]
+        if rep_: facts.append(("Repeat opponents", "; ".join(f'{opp_a(o)} {plural(len(v), "time")} ({rec(*wl(v))})' for o, v in sorted(rep_, key=lambda kv: -len(kv[1])))))
+        cc = {}
+        for g in gs: cc.setdefault(g["coach"], []).append(g)
+        if len(cc) > 1: facts.append(("By coach", "; ".join(f'{coach_link(c)} {rec(*wl(v))}' for c, v in sorted(cc.items(), key=lambda kv: (-len(kv[1]), kv[1][0]["d"])))))
+        body = "<h2>At a glance</h2>" + fact_html(facts) + body
+        others = [x for x in REAL_BOWLS if x != b and bowl_url(x)]
+        body += ("<h2>Alabama's other bowls</h2><div class=\"grid\">" + "".join(
+            f'<a href="{bowl_url(x)}">{E(x)}<small>{rec(*wl(BY_BOWL[x]))} · {len(BY_BOWL[x])} games</small></a>' for x in others) + "</div>")
+        body += '<a class="cta" href="/bowls/">Alabama bowl history</a>'
+        most = " It is the bowl Alabama has played in most." if REAL_BOWLS and b == REAL_BOWLS[0] else ""
+        lede = (f"Alabama has played in the {E(b)} {plural(n, 'time')} and has a {rec(*wl(gs))} record in it.{most} "
+                f"The most recent appearance was {game_line(last)} on {fdate(last['d'])}." + (f" {E(BOWL_FORMER[b])}" if b in BOWL_FORMER else ""))
+        write(u, page(u, f"Alabama {b} History: Every Appearance and Result | The Crimson Ledger",
+              f"Alabama is {rec(*wl(gs))} in {n} {b} appearances. Every game, score, opponent and coach from {gs[0]['d'][:4]} to {last['d'][:4]}.",
+              [("Home", "/"), ("Bowls", "/bowls/")], f"Alabama in the {b}", lede,
+              [("Appearances", n), ("Record", rec(*wl(gs))), ("First", gs[0]["d"][:4]), ("Latest", last["d"][:4])], body))
+        urls.append((u, last["d"]))
+    print(f"bowls {len(BG)} games, {sum(1 for b in BY_BOWL if bowl_url(b))} bowl pages, playoff {rec(*wl(PO))}")
+
+# ---------- national championships ----------
+TY = sorted(y for y in TITLES if y in SEASONS)
+def post_summary(y):
+    ps = [g for g in BY_SEASON.get(y, []) if g["note"] and g["note"] != "Kick-off Classic"]
+    return "; ".join(f'{RES_WORD[g["res"]].capitalize()} {score(g)} vs. {opp_a(g["opp"])}, {note_html(g)}' for g in ps) or "—"
+if TY:
+    tc = {}
+    for y in TY: tc.setdefault(SEASONS[y]["coach"], []).append(y)
+    tco = sorted(tc.items(), key=lambda kv: (-len(kv[1]), kv[1][0]))
+    rows = [f'<tr><td><a href="/seasons/{y}/">{y}</a></td><td>{coach_link(SEASONS[y]["coach"])}</td><td class="num">{rec(SEASONS[y]["w"], SEASONS[y]["l"], SEASONS[y]["t"])}</td>'
+            f'<td class="num">{SEASONS[y]["ap"] or "—"}</td><td class="wrap-ok">{post_summary(y)}</td></tr>' for y in reversed(TY)]
+    body = "<h2>Every title season</h2>" + tbl(["Season", "Coach", "#Record", "#Final AP", "Postseason"], rows)
+    if {1925, 1926, 1930, 1934, 1941} <= set(TY):
+        body += ('<p class="note">Five titles (1925, 1926, 1930, 1934 and 1941) come from NCAA-recognized selectors rather than the AP or coaches\' poll. '
+                 'The 1964 title (AP and UPI polls) and the 1973 title (UPI coaches\' poll) were voted before the bowl games, which Alabama lost. '
+                 'The AP poll began in 1936.</p>')
+    body += ("<h2>By coach</h2><div class=\"grid\">" + "".join(
+        f'<a href="{coach_url(c) if c in COACH_PAGES else "/seasons/" + str(ys_[0]) + "/"}">{E(c)}<small>{plural(len(ys_), "title")} · {", ".join(map(str, ys_))}</small></a>'
+        for c, ys_ in tco) + "</div>")
+    if TGS:
+        body += (f"<h2>National title games</h2><p>Alabama is {rec(*wl(TGS))} in BCS and College Football Playoff national championship games.</p>" +
+                 game_table(list(reversed(TGS)), True, show_season=True, show_coach=True))
+    body += '<a class="cta" href="/sec-championships/">Alabama\'s SEC championships</a>'
+    if len(tco) > 1 and len(tco[0][1]) == len(tco[1][1]):
+        top = f"{E(tco[0][0])} and {E(tco[1][0])} won {len(tco[0][1])} each."
+    else:
+        top = f"{E(tco[0][0])} won the most, {len(tco[0][1])}."
+    lede = (f"Alabama claims {len(TY)} national championships, from {E(SEASONS[TY[0]]['coach'])}'s {TY[0]} team to "
+            f"{E(SEASONS[TY[-1]]['coach'])}'s {TY[-1]} team. {top}")
+    unbeaten = sum(1 for y in TY if SEASONS[y]["l"] == 0)
+    write("/national-championships/", page("/national-championships/", f"Alabama National Championships: All {len(TY)} Title Seasons | The Crimson Ledger",
+          f"Alabama claims {len(TY)} national championships ({TY[0]}–{TY[-1]}). Every title season's coach, record, final AP ranking and bowl result, plus every national title game.",
+          [("Home", "/")], "Alabama National Championships", lede,
+          [("National titles", len(TY)), ("Unbeaten title teams", unbeaten), ("Title-game record", rec(*wl(TGS))), ("Coaches", len(tc))], body))
+    urls.append(("/national-championships/", G[-1]["d"]))
+
+# ---------- SEC championships ----------
+SCG = sorted([g for g in G if g["note"] == "SEC Championship"], key=lambda g: g["d"])
+STY = [y for y in SEC_TITLES if y in SEASONS]
+if STY:
+    sc = {}
+    for y in STY: sc.setdefault(SEASONS[y]["coach"], []).append(y)
+    sco = sorted(sc.items(), key=lambda kv: (-len(kv[1]), kv[1][0]))
+    def scg_cell(y):
+        gg = [g for g in SCG if g["s"] == y]
+        return f'{RES_WORD[gg[0]["res"]].capitalize()} {score(gg[0])} vs. {opp_a(gg[0]["opp"])}' if gg else "Standings"
+    rows = [f'<tr><td><a href="/seasons/{y}/">{y}</a>{" ★" if y in TITLES else ""}</td><td>{coach_link(SEASONS[y]["coach"])}</td>'
+            f'<td class="num">{rec(SEASONS[y]["w"], SEASONS[y]["l"], SEASONS[y]["t"])}</td><td class="num">{conf_rec(y)}</td><td>{scg_cell(y)}</td></tr>' for y in reversed(STY)]
+    body = ("<h2>Every SEC title</h2>" + tbl(["Season", "Coach", "#Overall", "#SEC", "Decided by"], rows) +
+            '<p class="note">★ Also a national championship season. SEC records are regular-season conference games. From 1933 to 1991 the champion was decided '
+            'by the conference standings, and some titles were shared; since 1992 the SEC Championship Game has decided it.</p>')
+    body += ("<h2>By coach</h2><div class=\"grid\">" + "".join(
+        f'<a href="{coach_url(c) if c in COACH_PAGES else "/seasons/" + str(ys_[0]) + "/"}">{E(c)}<small>{plural(len(ys_), "title")} · {", ".join(map(str, ys_))}</small></a>'
+        for c, ys_ in sco) + "</div>")
+    if SCG:
+        body += (f"<h2>SEC Championship Game</h2><p>Alabama has played in the SEC Championship Game {plural(len(SCG), 'time')} and is {rec(*wl(SCG))} in it.</p>" +
+                 game_table(list(reversed(SCG)), True, show_season=True, show_coach=True))
+    body += '<a class="cta" href="/national-championships/">Alabama\'s national championships</a>'
+    lede = (f"Alabama has won {len(STY)} SEC championships, more than any other school, beginning with the conference's first season in 1933. "
+            f"The most recent came in {STY[-1]}. {E(sco[0][0])} won {len(sco[0][1])} of them.")
+    write("/sec-championships/", page("/sec-championships/", f"Alabama SEC Championships: All {len(STY)} Titles | The Crimson Ledger",
+          f"Alabama has won {len(STY)} SEC football championships, the most of any school, from 1933 to {STY[-1]}. Every title season, plus Alabama's SEC Championship Game record.",
+          [("Home", "/")], "Alabama SEC Championships", lede,
+          [("SEC titles", len(STY)), ("Since 1992", sum(1 for y in STY if y >= 1992)), ("Title game record", rec(*wl(SCG)) if SCG else "—"), ("Coaches", len(sc))], body))
+    urls.append(("/sec-championships/", SCG[-1]["d"] if SCG else G[-1]["d"]))
+    print(f"titles: national {len(TY)}, SEC {len(STY)}")
+
+# ---------- coach pages (coaches with two or more seasons) ----------
+COACH_ORDER = sorted(CO.values(), key=lambda c: c["a"])
+WIN_RANK = {c["n"]: i for i, c in enumerate(sorted(CO.values(), key=lambda c: (-c["w"], c["a"])), 1)}
+CUR_COACH = SEASONS[years[-1]]["coach"]
+paged = [c for c in COACH_ORDER if c["n"] in COACH_PAGES]
+for i, c in enumerate(paged):
+    name = c["n"]
+    gs = sorted([g for g in G if g["coach"] == name], key=lambda g: g["d"])
+    ys, span = coach_years(name)
+    w_, l_, t_ = c["w"], c["l"], c["t"]
+    nt = sum(1 for y in ys if y in TITLES); ns = sum(1 for y in ys if y in SEC_TITLES)
+    bowls = [g for g in gs if is_bowl_game(g)]
+    won = [x for x in [plural(nt, "national championship") if nt else "", plural(ns, "SEC title") if ns else ""] if x]
+    lede = (f"{E(name)} coached Alabama for {len(ys)} seasons ({span}) and went {rec(w_, l_, t_)} on the field." +
+            (f" His teams won {' and '.join(won)}." if won else "") +
+            f" His {w_} wins rank No. {WIN_RANK[name]} among Alabama's {len(CO)} head coaches.")
+    tiles = [("Record", rec(w_, l_, t_)), ("Win pct", pf(pct(w_, l_, t_))), ("Seasons", len(ys))]
+    if nt: tiles.append(("National titles", nt))
+    if ns: tiles.append(("SEC titles", ns))
+    if bowls: tiles.append(("Bowl record", rec(*wl(bowls))))
+    srows = [f'<tr><td><a href="/seasons/{y}/">{y}</a></td><td class="num">{rec(SEASONS[y]["w"], SEASONS[y]["l"], SEASONS[y]["t"])}</td>'
+             f'<td class="num">{conf_rec(y)}</td><td class="wrap-ok">{E(SEASONS[y]["post"]) or "—"}</td><td class="num">{SEASONS[y]["ap"] or "—"}</td>'
+             f'<td>{", ".join(x for x in ["National" if y in TITLES else "", "SEC" if y in SEC_TITLES else ""] if x)}</td></tr>' for y in ys]
+    body = "<h2>Season by season</h2>" + tbl(["Season", "#Record", "#Conf.", "Postseason", "#Final AP", "Titles"], srows)
+    facts = []
+    for code, lab in (("H", "Home"), ("A", "Away"), ("N", "Neutral sites")):
+        sub = [g for g in gs if g["loc"] == code]
+        if sub: facts.append((lab, rec(*wl(sub))))
+    run = best = 0
+    for g in gs:
+        run = run + 1 if g["res"] == "W" else 0; best = max(best, run)
+    if best > 1: facts.append(("Longest win streak", f"{best} games"))
+    bw_ = biggest_win(gs)
+    if bw_: facts.append(("Biggest win", f'{score(bw_)} over {opp_a(bw_["opp"])}, {fdate(bw_["d"])}'))
+    au = [g for g in gs if g["opp"] == "Auburn"]
+    if au: facts.append(("Iron Bowl", f'<a href="/iron-bowl/">{rec(*wl(au))}</a> against Auburn'))
+    facts.append(("First game", f'{fdate(gs[0]["d"])}: {game_line(gs[0])}'))
+    facts.append(("Latest game" if name == CUR_COACH else "Last game", f'{fdate(gs[-1]["d"])}: {game_line(gs[-1])}'))
+    body += "<h2>At a glance</h2>" + fact_html(facts)
+    lm = [g for g in gs if g["d"] in NICK]
+    if lm:
+        body += ("<h2>Landmark games</h2><div class=\"facts\">" + "".join(
+            f'<div class="fact"><span>{fdate(g["d"])}</span><b>{E(NICK[g["d"]])}</b><br>{game_line(g)[0].upper() + game_line(g)[1:]}'
+            f'{(" in the " + note_html(g)) if g["note"] else ""}.{(" " + story_a(g)) if story_a(g) else ""}</div>' for g in lm) + "</div>")
+    post = [g for g in gs if g["note"] and g["note"] != "Kick-off Classic"]
+    if post: body += "<h2>Postseason games</h2>" + game_table(list(reversed(post)), True, show_season=True)
+    po = {}
+    for g in gs: po.setdefault(g["opp"], []).append(g)
+    body += (f"<h2>Against every opponent</h2><p>{E(name)} faced {plural(len(po), 'opponent')} at Alabama.</p>" +
+             tbl(["Opponent", "#Games", "#Record"], [f'<tr><td>{opp_a(o)}</td><td class="num">{len(v)}</td><td class="num">{rec(*wl(v))}</td></tr>'
+                                                    for o, v in sorted(po.items(), key=lambda kv: (-len(kv[1]), kv[0]))]))
+    sts = list({st["slug"]: st for y in ys for st in STORY_BY_SEASON.get(y, [])}.values())
+    if sts:
+        body += ("<h2>Stories from his era</h2><div class=\"grid\">" + "".join(
+            f'<a href="/stories/{st["slug"]}/">{E(st["title"])}</a>' for st in sts) + "</div>")
+    prev_ = f'<a href="{coach_url(paged[i-1]["n"])}">← {E(paged[i-1]["n"])}</a>' if i else "<span></span>"
+    next_ = f'<a href="{coach_url(paged[i+1]["n"])}">{E(paged[i+1]["n"])} →</a>' if i + 1 < len(paged) else "<span></span>"
+    body += f'<nav class="pn" aria-label="Other coaches">{prev_}<a href="/coaches/">All coaches</a>{next_}</nav>'
+    path = coach_url(name)
+    write(path, page(path, f"{name} at Alabama: Record, Seasons and Titles | The Crimson Ledger",
+          f"{name} went {rec(w_, l_, t_)} as Alabama's head coach ({span}). Season-by-season records, bowl games, titles and his record against every opponent.",
+          [("Home", "/"), ("Coaches", "/coaches/")], name, lede, tiles, body))
+    urls.append((path, gs[-1]["d"]))
+print(f"coach pages {len(paged)}")
+
+# ---------- on this day: one page per calendar date with at least one game ----------
+OTD = {}
+for g in G: OTD.setdefault(g["d"][5:], []).append(g)
+def otd_label(k): m, d = k.split("-"); return f"{MONTHS[int(m) - 1]} {int(d)}"
+def otd_url(k): m, d = k.split("-"); return f"/on-this-day/{MONTHS[int(m) - 1].lower()}-{int(d)}/"
+SEASON_ORDER = lambda k: ((int(k[:2]) - 8) % 12, k)   # August first, as the season runs
+OTD_KEYS = sorted(OTD, key=SEASON_ORDER)
+for i, k in enumerate(OTD_KEYS):
+    gs = sorted(OTD[k], key=lambda g: g["d"], reverse=True)
+    lab = otd_label(k); n = len(gs); w_, l_, t_ = wl(gs)
+    if n == 1:
+        lede = f"Alabama has played once on {lab}: {game_line(gs[0])} in {gs[0]['d'][:4]}."
+    else:
+        lede = (f"Alabama has played {n} games on {lab} and is {rec(w_, l_, t_)} on this date. "
+                f"The first was in {gs[-1]['d'][:4]} and the most recent in {gs[0]['d'][:4]}.")
+    facts = []
+    if n > 1:
+        bw_ = biggest_win(gs)
+        if bw_: facts.append(("Biggest win", f'{score(bw_)} over {opp_a(bw_["opp"])}, {bw_["d"][:4]}'))
+        ps = [g for g in gs if g["note"] and g["note"] != "Kick-off Classic"]
+        if ps: facts.append(("Postseason games", f"{len(ps)} ({rec(*wl(ps))})"))
+        oc = {}
+        for g in gs: oc.setdefault(g["opp"], []).append(g)
+        mo = max(oc.items(), key=lambda kv: (len(kv[1]), kv[1][0]["d"]))
+        if len(mo[1]) > 1: facts.append(("Most common opponent", f'{opp_a(mo[0])}, {plural(len(mo[1]), "time")} ({rec(*wl(mo[1]))})'))
+        facts.append(("Points scored", f'Alabama {sum(g["a"] for g in gs)}, opponents {sum(g["o"] for g in gs)}'))
+    lm = [g for g in gs if g["d"] in NICK]
+    for g in lm: facts.insert(0, ("Landmark game", f'{g["d"][:4]}: <b>{E(NICK[g["d"]])}</b>, {game_line(g)}'))
+    body = ("<h2>At a glance</h2>" + fact_html(facts) if facts else "")
+    rows = [f'<tr><td>{yr_cell(g)}</td><td>{opp_a(g["opp"])}</td><td class="{g["res"]}">{g["res"]}</td><td class="num">{score(g)}</td>'
+            f'<td>{E(site_txt(g))}</td><td>{coach_link(g["coach"])}</td><td class="wrap-ok">{extras(g, with_note=True)}</td></tr>' for g in gs]
+    body += f"<h2>Every game on {lab}</h2>" + tbl(["Year", "Opponent", "Result", "#Score", "Site", "Coach", "Notes"], rows)
+    if n <= 2:
+        body += f"<h2>{'The season' if n == 1 else 'The seasons'}</h2>" + "".join(f"<p>{season_line(g['s'])}</p>" for g in reversed(gs))
+    sts = [st for st in STORIES if (st.get("date") or "")[5:] == k]
+    if sts:
+        body += "<h2>Stories from this date</h2><div class=\"grid\">" + "".join(f'<a href="/stories/{st["slug"]}/">{E(st["title"])}</a>' for st in sts) + "</div>"
+    pk, nk = OTD_KEYS[i - 1], OTD_KEYS[(i + 1) % len(OTD_KEYS)]
+    body += (f'<nav class="pn" aria-label="Other dates"><a href="{otd_url(pk)}">← {otd_label(pk)}</a><a href="/on-this-day/">All dates</a>'
+             f'<a href="{otd_url(nk)}">{otd_label(nk)} →</a></nav>')
+    path = otd_url(k)
+    write(path, page(path, f"Alabama Football On This Day: {lab} | The Crimson Ledger",
+          f"Every Alabama football game played on {lab}: " + (f"{n} games since {gs[-1]['d'][:4]}, a {rec(w_, l_, t_)} record" if n > 1 else f"the {gs[0]['d'][:4]} game against {gs[0]['opp']}") +
+          ", with scores, opponents and coaches.",
+          [("Home", "/"), ("On This Day", "/on-this-day/")], f"Alabama on {lab}", lede,
+          [("Game" if n == 1 else "Games", n), ("Record", rec(w_, l_, t_))] + ([("Year", gs[0]["d"][:4])] if n == 1 else [("First", gs[-1]["d"][:4]), ("Latest", gs[0]["d"][:4])]), body))
+    urls.append((path, gs[0]["d"]))
+months_ = []
+for k in OTD_KEYS:
+    if not months_ or months_[-1][0] != k[:2]: months_.append((k[:2], []))
+    months_[-1][1].append(k)
+body = "".join(f"<h2>{MONTHS[int(m) - 1]}</h2><div class=\"grid\">" + "".join(
+    f'<a href="{otd_url(k)}">{otd_label(k)}<small>{plural(len(OTD[k]), "game")} · {rec(*wl(OTD[k]))}</small></a>' for k in ks) + "</div>" for m, ks in months_)
+write("/on-this-day/", page("/on-this-day/", "Alabama Football On This Day: Every Game by Date | The Crimson Ledger",
+      f"Every Alabama football game since 1892, sorted by calendar date. Pick any of {len(OTD)} dates to see every game Alabama played on it.",
+      [("Home", "/")], "Alabama On This Day",
+      f"Alabama has played on {len(OTD)} different calendar dates since 1892, from {otd_label(OTD_KEYS[0])} to {otd_label(OTD_KEYS[-1])}. Pick a date to see every game played on it.",
+      [("Dates", len(OTD)), ("Games", len(G))], body))
+urls.append(("/on-this-day/", G[-1]["d"]))
+print(f"on this day {len(OTD)} dates")
+
 
 # ---------- /games/ and /records/: the built home page with a different set of sections shown ----------
 home = open(os.path.join(ROOT, "index.html")).read()

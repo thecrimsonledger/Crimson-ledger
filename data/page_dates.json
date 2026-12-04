@@ -1,1702 +1,2334 @@
 {
 "/": [
-"d08a176bb278c849",
+"e6780749ac5fc3d7",
+"2026-12-04"
+],
+"/bowls/": [
+"a6e8ac20b06bcb53",
+"2026-12-04"
+],
+"/bowls/bluebonnet-bowl/": [
+"d25779c7a9466bcf",
+"2026-12-04"
+],
+"/bowls/citrus-bowl/": [
+"210a1151b1b47513",
+"2026-12-04"
+],
+"/bowls/cotton-bowl/": [
+"f86fe93e2d69954a",
+"2026-12-04"
+],
+"/bowls/gator-bowl/": [
+"b37306c51f0883a5",
+"2026-12-04"
+],
+"/bowls/independence-bowl/": [
+"399c6c6beefdcb4c",
+"2026-12-04"
+],
+"/bowls/liberty-bowl/": [
+"4afe71752fbde5a7",
+"2026-12-04"
+],
+"/bowls/music-city-bowl/": [
+"0f0d8ca868b5a7f9",
+"2026-12-04"
+],
+"/bowls/orange-bowl/": [
+"accae3efd1d1dc18",
+"2026-12-04"
+],
+"/bowls/reliaquest-bowl/": [
+"f15be6d4de334578",
+"2026-12-04"
+],
+"/bowls/rose-bowl/": [
+"7c03239abbe24496",
+"2026-12-04"
+],
+"/bowls/sugar-bowl/": [
+"26d7b198bdc5c199",
+"2026-12-04"
+],
+"/bowls/sun-bowl/": [
+"0f6a844b4f24afc7",
 "2026-12-04"
 ],
 "/coaches/": [
-"2b40c9152a80ddbe",
+"2e56de12eafa135e",
+"2026-12-04"
+],
+"/coaches/bear-bryant/": [
+"4cf26e35e778914d",
+"2026-12-04"
+],
+"/coaches/bill-curry/": [
+"c2963eb882b56c12",
+"2026-12-04"
+],
+"/coaches/d-v-graves/": [
+"fcdbf03f4fe95f9a",
+"2026-12-04"
+],
+"/coaches/dennis-franchione/": [
+"0560b413298d9e77",
+"2026-12-04"
+],
+"/coaches/eli-abbott/": [
+"0eb598f18548455f",
+"2026-12-04"
+],
+"/coaches/frank-thomas/": [
+"8d655eb249ab7265",
+"2026-12-04"
+],
+"/coaches/gene-stallings/": [
+"7852a4d974e71df3",
+"2026-12-04"
+],
+"/coaches/harold-drew/": [
+"d3b088b3577f9a74",
+"2026-12-04"
+],
+"/coaches/j-b-whitworth/": [
+"41061860f757c8db",
+"2026-12-04"
+],
+"/coaches/j-w-h-pollard/": [
+"b8cd4c1caa2a4591",
+"2026-12-04"
+],
+"/coaches/kalen-deboer/": [
+"c851bdd644ae07a7",
+"2026-12-04"
+],
+"/coaches/mike-dubose/": [
+"28e6a0f9c1ddc1bd",
+"2026-12-04"
+],
+"/coaches/mike-shula/": [
+"471242603cfb3df6",
+"2026-12-04"
+],
+"/coaches/nick-saban/": [
+"ba390809d576271d",
+"2026-12-04"
+],
+"/coaches/ray-perkins/": [
+"4634121ff932fe2d",
+"2026-12-04"
+],
+"/coaches/thomas-kelley/": [
+"2787f54036ce4c5e",
+"2026-12-04"
+],
+"/coaches/w-b-blount/": [
+"304f2ca2f86dc8eb",
+"2026-12-04"
+],
+"/coaches/wallace-wade/": [
+"4673718fd7d01a6f",
+"2026-12-04"
+],
+"/coaches/xen-c-scott/": [
+"b73627f729aa12e8",
 "2026-12-04"
 ],
 "/games/": [
-"719c35de25ac1f5c",
+"6a31d2563be7a01b",
 "2026-12-04"
 ],
 "/iron-bowl/": [
-"b528cc58cf01e1ce",
+"80c0c3f6bcec5695",
+"2026-12-04"
+],
+"/national-championships/": [
+"a06b96f4bb34ff62",
+"2026-12-04"
+],
+"/on-this-day/": [
+"c111597a0d76d21d",
+"2026-12-04"
+],
+"/on-this-day/august-27/": [
+"24e9c7adcf01f6df",
+"2026-12-04"
+],
+"/on-this-day/august-30/": [
+"b6a89b690baea55d",
+"2026-12-04"
+],
+"/on-this-day/august-31/": [
+"a5259dcd64522f68",
+"2026-12-04"
+],
+"/on-this-day/december-1/": [
+"9d893eaa11a604bb",
+"2026-12-04"
+],
+"/on-this-day/december-10/": [
+"79a9683f1918573c",
+"2026-12-04"
+],
+"/on-this-day/december-12/": [
+"b111f2cd3b1cadbf",
+"2026-12-04"
+],
+"/on-this-day/december-13/": [
+"95b0c128e76e9c8e",
+"2026-12-04"
+],
+"/on-this-day/december-17/": [
+"b5b4ebd99fc19c40",
+"2026-12-04"
+],
+"/on-this-day/december-19/": [
+"23ab4698b678947c",
+"2026-12-04"
+],
+"/on-this-day/december-2/": [
+"672e7d9639390b3a",
+"2026-12-04"
+],
+"/on-this-day/december-20/": [
+"6491f10b4384f854",
+"2026-12-04"
+],
+"/on-this-day/december-24/": [
+"84ee01e7cc2e591f",
+"2026-12-04"
+],
+"/on-this-day/december-25/": [
+"19b0e67933726837",
+"2026-12-04"
+],
+"/on-this-day/december-27/": [
+"dca7d76d5051d960",
+"2026-12-04"
+],
+"/on-this-day/december-28/": [
+"1cc238eea1ff9b22",
+"2026-12-04"
+],
+"/on-this-day/december-29/": [
+"7ce0d560a09bf4c8",
+"2026-12-04"
+],
+"/on-this-day/december-3/": [
+"5dc332fd86be09dd",
+"2026-12-04"
+],
+"/on-this-day/december-30/": [
+"09eb295077c236d7",
+"2026-12-04"
+],
+"/on-this-day/december-31/": [
+"ae8c4a0cdfd7dc59",
+"2026-12-04"
+],
+"/on-this-day/december-4/": [
+"76d2211e00ad31f9",
+"2026-12-04"
+],
+"/on-this-day/december-5/": [
+"49418c53ed140290",
+"2026-12-04"
+],
+"/on-this-day/december-6/": [
+"f8b0b56119f98cbb",
+"2026-12-04"
+],
+"/on-this-day/december-7/": [
+"49c9953fce99b30c",
+"2026-12-04"
+],
+"/on-this-day/december-8/": [
+"2cab582215dea0b6",
+"2026-12-04"
+],
+"/on-this-day/february-22/": [
+"247a54e68623ff6b",
+"2026-12-04"
+],
+"/on-this-day/january-1/": [
+"fad91198467c26f2",
+"2026-12-04"
+],
+"/on-this-day/january-10/": [
+"51192a642ded1c2f",
+"2026-12-04"
+],
+"/on-this-day/january-11/": [
+"2757dd73b9cd6459",
+"2026-12-04"
+],
+"/on-this-day/january-2/": [
+"6d8c1acedf115ccd",
+"2026-12-04"
+],
+"/on-this-day/january-7/": [
+"19a9f52812e53e0f",
+"2026-12-04"
+],
+"/on-this-day/january-8/": [
+"295181ea21604b4b",
+"2026-12-04"
+],
+"/on-this-day/january-9/": [
+"01867b9cadea8531",
+"2026-12-04"
+],
+"/on-this-day/november-1/": [
+"dbfa2e89a8e7ad2c",
+"2026-12-04"
+],
+"/on-this-day/november-10/": [
+"2f695ac4b5cb2d7d",
+"2026-12-04"
+],
+"/on-this-day/november-11/": [
+"04e586fac3178b66",
+"2026-12-04"
+],
+"/on-this-day/november-12/": [
+"3befd5af20e70c15",
+"2026-12-04"
+],
+"/on-this-day/november-13/": [
+"7ae10892d7efd685",
+"2026-12-04"
+],
+"/on-this-day/november-14/": [
+"1a6560ac06b80ff2",
+"2026-12-04"
+],
+"/on-this-day/november-15/": [
+"a87f6563e54c412a",
+"2026-12-04"
+],
+"/on-this-day/november-16/": [
+"30e37d0e6e1ae7ff",
+"2026-12-04"
+],
+"/on-this-day/november-17/": [
+"3427e57922d111f6",
+"2026-12-04"
+],
+"/on-this-day/november-18/": [
+"b4ae0dc06b7aa925",
+"2026-12-04"
+],
+"/on-this-day/november-19/": [
+"01b261a2d8cc953c",
+"2026-12-04"
+],
+"/on-this-day/november-2/": [
+"2f877a7f2713ed71",
+"2026-12-04"
+],
+"/on-this-day/november-20/": [
+"d902024bddc583a6",
+"2026-12-04"
+],
+"/on-this-day/november-21/": [
+"e83909c76c0d7493",
+"2026-12-04"
+],
+"/on-this-day/november-22/": [
+"fcc8f37c6707b049",
+"2026-12-04"
+],
+"/on-this-day/november-23/": [
+"bfe61c7e9cb11911",
+"2026-12-04"
+],
+"/on-this-day/november-24/": [
+"7bb745ae3d5623c5",
+"2026-12-04"
+],
+"/on-this-day/november-25/": [
+"8a430418aa141159",
+"2026-12-04"
+],
+"/on-this-day/november-26/": [
+"a7cb34facc926c23",
+"2026-12-04"
+],
+"/on-this-day/november-27/": [
+"18fc80f7db5bdbce",
+"2026-12-04"
+],
+"/on-this-day/november-28/": [
+"3296b565745b909b",
+"2026-12-04"
+],
+"/on-this-day/november-29/": [
+"7ad4432896e89a85",
+"2026-12-04"
+],
+"/on-this-day/november-3/": [
+"e2974432d679857a",
+"2026-12-04"
+],
+"/on-this-day/november-30/": [
+"7c0317df61d8ab05",
+"2026-12-04"
+],
+"/on-this-day/november-4/": [
+"33c9fa47f4c1d4d4",
+"2026-12-04"
+],
+"/on-this-day/november-5/": [
+"89d113737fc3b878",
+"2026-12-04"
+],
+"/on-this-day/november-6/": [
+"02d1f259b0c5ae85",
+"2026-12-04"
+],
+"/on-this-day/november-7/": [
+"76d27ab4fb3f05d8",
+"2026-12-04"
+],
+"/on-this-day/november-8/": [
+"db174461813a29b8",
+"2026-12-04"
+],
+"/on-this-day/november-9/": [
+"4cf1bf35b20d4458",
+"2026-12-04"
+],
+"/on-this-day/october-1/": [
+"3f3dfd9c4ab6e2b7",
+"2026-12-04"
+],
+"/on-this-day/october-10/": [
+"530484eb0339369b",
+"2026-12-04"
+],
+"/on-this-day/october-11/": [
+"dde1bb3f2f8b0ac2",
+"2026-12-04"
+],
+"/on-this-day/october-12/": [
+"35c7ea9a11d49fa5",
+"2026-12-04"
+],
+"/on-this-day/october-13/": [
+"cb0225622359ccdf",
+"2026-12-04"
+],
+"/on-this-day/october-14/": [
+"176bc2a2a7fcd417",
+"2026-12-04"
+],
+"/on-this-day/october-15/": [
+"7de367f49887c81a",
+"2026-12-04"
+],
+"/on-this-day/october-16/": [
+"cbfe39a1f50d7a2e",
+"2026-12-04"
+],
+"/on-this-day/october-17/": [
+"593cd0e0947fc445",
+"2026-12-04"
+],
+"/on-this-day/october-18/": [
+"dca795283a9488ef",
+"2026-12-04"
+],
+"/on-this-day/october-19/": [
+"01d02d54ef5be4f5",
+"2026-12-04"
+],
+"/on-this-day/october-2/": [
+"1dd3001b51fede6c",
+"2026-12-04"
+],
+"/on-this-day/october-20/": [
+"6c80a13c1d78bb0c",
+"2026-12-04"
+],
+"/on-this-day/october-21/": [
+"7c8f2babd0c264a0",
+"2026-12-04"
+],
+"/on-this-day/october-22/": [
+"de8435c3a40c883c",
+"2026-12-04"
+],
+"/on-this-day/october-23/": [
+"d0584ff5c1f37b54",
+"2026-12-04"
+],
+"/on-this-day/october-24/": [
+"fe678fded31b5287",
+"2026-12-04"
+],
+"/on-this-day/october-25/": [
+"2954f1a9af2732c1",
+"2026-12-04"
+],
+"/on-this-day/october-26/": [
+"2c39cef65f52ceb6",
+"2026-12-04"
+],
+"/on-this-day/october-27/": [
+"2eb269ddfa88a2e4",
+"2026-12-04"
+],
+"/on-this-day/october-28/": [
+"fb4001ca2aae2080",
+"2026-12-04"
+],
+"/on-this-day/october-29/": [
+"47124bc671bbbbac",
+"2026-12-04"
+],
+"/on-this-day/october-3/": [
+"001628fa3a3e7689",
+"2026-12-04"
+],
+"/on-this-day/october-30/": [
+"86adf409e87546fd",
+"2026-12-04"
+],
+"/on-this-day/october-31/": [
+"4b8f14fe8a1255fd",
+"2026-12-04"
+],
+"/on-this-day/october-4/": [
+"885dac839001ba24",
+"2026-12-04"
+],
+"/on-this-day/october-5/": [
+"dfbe4a27811a3615",
+"2026-12-04"
+],
+"/on-this-day/october-6/": [
+"5574ccf35d8fea7a",
+"2026-12-04"
+],
+"/on-this-day/october-7/": [
+"4b47531e67e4dec1",
+"2026-12-04"
+],
+"/on-this-day/october-8/": [
+"2591610ebaf1afcb",
+"2026-12-04"
+],
+"/on-this-day/october-9/": [
+"b31dc52a5690297e",
+"2026-12-04"
+],
+"/on-this-day/september-1/": [
+"0042dd47342b6ce5",
+"2026-12-04"
+],
+"/on-this-day/september-10/": [
+"9683be769c10e25b",
+"2026-12-04"
+],
+"/on-this-day/september-11/": [
+"727feb552fb19765",
+"2026-12-04"
+],
+"/on-this-day/september-12/": [
+"75328a08a0a5bfdc",
+"2026-12-04"
+],
+"/on-this-day/september-13/": [
+"0ec0838257c0c6ad",
+"2026-12-04"
+],
+"/on-this-day/september-14/": [
+"d506247bbb2ee87a",
+"2026-12-04"
+],
+"/on-this-day/september-15/": [
+"2d02ac4141d4f207",
+"2026-12-04"
+],
+"/on-this-day/september-16/": [
+"fd740d9ca9fc7f67",
+"2026-12-04"
+],
+"/on-this-day/september-17/": [
+"a1ac2c7974be25be",
+"2026-12-04"
+],
+"/on-this-day/september-18/": [
+"3f3b94ed21d23537",
+"2026-12-04"
+],
+"/on-this-day/september-19/": [
+"a7f7f6f1bdd81d88",
+"2026-12-04"
+],
+"/on-this-day/september-2/": [
+"0d3782d0aa2f1a3e",
+"2026-12-04"
+],
+"/on-this-day/september-20/": [
+"4bd8eba03be5b899",
+"2026-12-04"
+],
+"/on-this-day/september-21/": [
+"d637137f2310238c",
+"2026-12-04"
+],
+"/on-this-day/september-22/": [
+"6e30c2792ee4e49d",
+"2026-12-04"
+],
+"/on-this-day/september-23/": [
+"ece42525a2c21d13",
+"2026-12-04"
+],
+"/on-this-day/september-24/": [
+"aeba793befed3cce",
+"2026-12-04"
+],
+"/on-this-day/september-25/": [
+"e755004430358da5",
+"2026-12-04"
+],
+"/on-this-day/september-26/": [
+"3652d7ee28994309",
+"2026-12-04"
+],
+"/on-this-day/september-27/": [
+"56cffbc44e704098",
+"2026-12-04"
+],
+"/on-this-day/september-28/": [
+"e73607f2141b64f7",
+"2026-12-04"
+],
+"/on-this-day/september-29/": [
+"f3306fd348d5f7a3",
+"2026-12-04"
+],
+"/on-this-day/september-3/": [
+"8666bbc80fdd5bc5",
+"2026-12-04"
+],
+"/on-this-day/september-30/": [
+"4a0923b3cc5358cf",
+"2026-12-04"
+],
+"/on-this-day/september-4/": [
+"392e167ab95e990e",
+"2026-12-04"
+],
+"/on-this-day/september-5/": [
+"d8bc72f245d1d9ad",
+"2026-12-04"
+],
+"/on-this-day/september-6/": [
+"87d38fbf9695bcbd",
+"2026-12-04"
+],
+"/on-this-day/september-7/": [
+"46601aa5f4177045",
+"2026-12-04"
+],
+"/on-this-day/september-8/": [
+"c63ae57eda1f262b",
+"2026-12-04"
+],
+"/on-this-day/september-9/": [
+"e62eae710043f503",
 "2026-12-04"
 ],
 "/players/": [
-"b1298a307298b103",
+"f5fb10700bcf9cbf",
 "2026-12-04"
 ],
 "/players/a-j-mccarron/": [
-"95bfdbac6b45a49b",
+"d95dfdd74117ce2e",
 "2026-12-04"
 ],
 "/players/adam-griffith/": [
-"e4da0bd0af848974",
+"587434a60c214e3c",
 "2026-12-04"
 ],
 "/players/al-lary/": [
-"c7007eceb1df1400",
+"bace3118a1f2aa15",
 "2026-12-04"
 ],
 "/players/amari-cooper/": [
-"771a5114b28903a5",
+"d769937141165125",
 "2026-12-04"
 ],
 "/players/andrew-zow/": [
-"4cd23d6c0e04c8d5",
+"a25dd7e3b6e1cc1b",
 "2026-12-04"
 ],
 "/players/andy-pappanastos/": [
-"fae09fe90e11748f",
+"d441f7f957a993fc",
 "2026-12-04"
 ],
 "/players/antonio-langham/": [
-"e97c39e6517684b0",
+"bdfa2b5903958e33",
 "2026-12-04"
 ],
 "/players/antwan-odom/": [
-"77ecdea967aef262",
+"93575650cc54f200",
 "2026-12-04"
 ],
 "/players/ardarius-stewart/": [
-"3a662e58f0c20b1a",
+"d2e32ba792d9e67f",
 "2026-12-04"
 ],
 "/players/austin-mack/": [
-"d33799e383012680",
+"a64b92550d28a76f",
 "2026-12-04"
 ],
 "/players/blake-sims/": [
-"9ea62384c5decde8",
+"3ca17bd67284a61d",
 "2026-12-04"
 ],
 "/players/bobby-humphrey/": [
-"19c609528c8320a1",
+"ce13ff96126b3af4",
 "2026-12-04"
 ],
 "/players/bobby-marlow/": [
-"47af5f8fd7a5c26b",
+"46598f19952ce9d9",
 "2026-12-04"
 ],
 "/players/bobby-wilson/": [
-"2bea7a92415be820",
+"3b0c48b4d01e129d",
 "2026-12-04"
 ],
 "/players/brian-bostick/": [
-"f76ffb4826863e3a",
+"74bfd1b73cbb8cb0",
 "2026-12-04"
 ],
 "/players/brian-robinson-jr/": [
-"cd44449d0848a577",
+"3665edd679d0c866",
 "2026-12-04"
 ],
 "/players/brodie-croyle/": [
-"97145b08acd771f0",
+"9c97f94bdd16b3e6",
 "2026-12-04"
 ],
 "/players/bryce-young/": [
-"cc7936f8be8916d7",
+"04a76fc6d934dd60",
 "2026-12-04"
 ],
 "/players/c-j-mosley/": [
-"3235a83966ef1ef9",
+"ca2a217976756e1e",
 "2026-12-04"
 ],
 "/players/cade-foster/": [
-"911399653a4b73a0",
+"9447d38b30bf1997",
 "2026-12-04"
 ],
 "/players/calvin-ridley/": [
-"63e5bd11d8e0c00b",
+"5e514720293db8f4",
 "2026-12-04"
 ],
 "/players/conor-talty/": [
-"474fa1cb18810ef9",
+"f25e455111586820",
 "2026-12-04"
 ],
 "/players/cornelius-bennett/": [
-"2b2cd49430be7feb",
+"e9ce2ff05df67250",
 "2026-12-04"
 ],
 "/players/cotton-clark/": [
-"7824c9017fe7e729",
+"095dff27b861c335",
 "2026-12-04"
 ],
 "/players/d-j-hall/": [
-"7b2cd708242e62cf",
+"c02b753ba0dd0f7d",
 "2026-12-04"
 ],
 "/players/dallas-turner/": [
-"44dc3c0db8bbe548",
+"0a21dfb3fee26da2",
 "2026-12-04"
 ],
 "/players/damien-harris/": [
-"67bec83050f5d099",
+"ee4cca05d728428c",
 "2026-12-04"
 ],
 "/players/damien-jeffries/": [
-"1f1677cb41ce8259",
+"85525e31e3cbe574",
 "2026-12-04"
 ],
 "/players/darrell-blackburn/": [
-"557d772db13187bb",
+"338ffecd38a0f53c",
 "2026-12-04"
 ],
 "/players/david-bailey/": [
-"8336a9b201109beb",
+"fb0b5b9d07b55909",
 "2026-12-04"
 ],
 "/players/david-casteal/": [
-"c7f424b198466ff3",
+"769763464a621b55",
 "2026-12-04"
 ],
 "/players/david-palmer/": [
-"f8239c0df52075b8",
+"d96424c0fa6136d2",
 "2026-12-04"
 ],
 "/players/demeco-ryans/": [
-"270ddc8d3c46abb5",
+"2300b937f88b0ffd",
 "2026-12-04"
 ],
 "/players/dennis-homan/": [
-"95dd59e05e948606",
+"455e7fba44ba945a",
 "2026-12-04"
 ],
 "/players/derrick-henry/": [
-"521c0a31fa6dc120",
+"a61ecddc9d762599",
 "2026-12-04"
 ],
 "/players/derrick-thomas/": [
-"d7887c9e56feae81",
+"172abb17b190c66a",
 "2026-12-04"
 ],
 "/players/devonta-smith/": [
-"f37301162c3037d2",
+"4073525010019036",
 "2026-12-04"
 ],
 "/players/dicky-thompson/": [
-"46b6af6beb0ea9eb",
+"3d36a506428f22ea",
 "2026-12-04"
 ],
 "/players/eddie-lacy/": [
-"7978899a31680f8d",
+"7f54858bb28180c7",
 "2026-12-04"
 ],
 "/players/emanuel-king/": [
-"420c22995322a003",
+"1fb6f06a07a4efdf",
 "2026-12-04"
 ],
 "/players/eric-curry/": [
-"11a87b01c0f5ee8e",
+"b29b25869cf14e04",
 "2026-12-04"
 ],
 "/players/freddie-milons/": [
-"0e10f333800ec4dc",
+"64e5b81ffd1c2d87",
 "2026-12-04"
 ],
 "/players/gary-hollingsworth/": [
-"a70d8bd5ac3eb244",
+"211f30bae53e3a8b",
 "2026-12-04"
 ],
 "/players/george-teague/": [
-"08a24e66c359c9c3",
+"ce938bcb7e67ad66",
 "2026-12-04"
 ],
 "/players/glen-coffee/": [
-"d81262a0ea97d817",
+"24f18f9f2724569e",
 "2026-12-04"
 ],
 "/players/greg-mcelroy/": [
-"98a7281340571ce0",
+"51cd3a8baa6c44ee",
 "2026-12-04"
 ],
 "/players/harry-gilmer/": [
-"35a6a4f152a84115",
+"1ecb8a4d9ea37f64",
 "2026-12-04"
 ],
 "/players/henry-ruggs-iii/": [
-"0c6be5ca247ababc",
+"a74c5952a3e77e69",
 "2026-12-04"
 ],
 "/players/hootie-ingram/": [
-"d9cb9bfa73e5efdb",
+"294825e606b62000",
 "2026-12-04"
 ],
 "/players/isaiah-horton/": [
-"ddb039d0a4f8bfeb",
+"13a4cbcef6bd84c9",
 "2026-12-04"
 ],
 "/players/jake-coker/": [
-"e4fd843741e8f6ca",
+"64e6e27ae3feb8d5",
 "2026-12-04"
 ],
 "/players/jalen-hurts/": [
-"678bd130c2804ab0",
+"203b78f8e37fbf0d",
 "2026-12-04"
 ],
 "/players/jalen-milroe/": [
-"5ce9b235ec57fcb9",
+"739918aff8877faa",
 "2026-12-04"
 ],
 "/players/jameson-williams/": [
-"de0c653ea1ea9de1",
+"a44d8fdd1ed575af",
 "2026-12-04"
 ],
 "/players/jamie-christensen/": [
-"4d4bef06a04c4c3c",
+"d58fd3ca33b05244",
 "2026-12-04"
 ],
 "/players/jarret-johnson/": [
-"d89b17b0d57aab69",
+"d1e86a26f7c8ab3c",
 "2026-12-04"
 ],
 "/players/jay-barker/": [
-"b786351729ffcb51",
+"3c828f33b8f5fbab",
 "2026-12-04"
 ],
 "/players/jaylen-waddle/": [
-"14a4331e7c0d6043",
+"f3cb0ec569bbe3f0",
 "2026-12-04"
 ],
 "/players/jeremiah-castille/": [
-"945e51e0ad40a05d",
+"24e736916d45aa2d",
 "2026-12-04"
 ],
 "/players/jeremy-nunley/": [
-"50c0af23c35f32c0",
+"1b0f56024db651d7",
 "2026-12-04"
 ],
 "/players/jeremy-shelley/": [
-"5ea583ea2de8da07",
+"8164ebbf7292dbda",
 "2026-12-04"
 ],
 "/players/jerry-jeudy/": [
-"4b0eb663d79a786f",
+"2e9db6a700f26c0f",
 "2026-12-04"
 ],
 "/players/jihaad-campbell/": [
-"95dc64fdcbbc6df7",
+"84a1c6077b18cd73",
 "2026-12-04"
 ],
 "/players/john-copeland/": [
-"cdb58cdc7baf7f85",
+"5364976717f94cfb",
 "2026-12-04"
 ],
 "/players/john-mangum/": [
-"b3f7d1aca32c60d6",
+"115fe112622d2697",
 "2026-12-04"
 ],
 "/players/john-metchie-iii/": [
-"7f2013b4a27226cb",
+"6f96b6b8ca1de317",
 "2026-12-04"
 ],
 "/players/john-parker-wilson/": [
-"7d6f69d3c03d520e",
+"c3da5d24081da95e",
 "2026-12-04"
 ],
 "/players/johnny-musso/": [
-"24be016094840aeb",
+"2d3164468c27b547",
 "2026-12-04"
 ],
 "/players/jonathan-allen/": [
-"2d976d3e6c2e2bfb",
+"f31c3ba28b715e88",
 "2026-12-04"
 ],
 "/players/joseph-bulovas/": [
-"095d0065ea78805f",
+"bcffd967a160355c",
 "2026-12-04"
 ],
 "/players/julio-jones/": [
-"971f6a45b0a0dad9",
+"d234570fd11e16c3",
 "2026-12-04"
 ],
 "/players/keelon-russell/": [
-"52e23887f8909909",
+"a049c6f48791aff1",
 "2026-12-04"
 ],
 "/players/keith-mccants/": [
-"51543333aadf3b88",
+"714f5a45ccbba527",
 "2026-12-04"
 ],
 "/players/kenneth-darby/": [
-"8c755d297c92ffb9",
+"05402db6cad63587",
 "2026-12-04"
 ],
 "/players/kermit-kendrick/": [
-"94a818ff3702acc3",
+"f4adf5bbcfcaafb8",
 "2026-12-04"
 ],
 "/players/kevin-jackson/": [
-"4b8167f54997fd1a",
+"aeb64497d71c5ca4",
 "2026-12-04"
 ],
 "/players/kindal-moorehead/": [
-"dccfb9c41359dc35",
+"ac2de8ebd29a4901",
 "2026-12-04"
 ],
 "/players/lee-roy-jordan/": [
-"26958a471de60a2e",
+"f0d06129cc017242",
 "2026-12-04"
 ],
 "/players/leigh-tiffin/": [
-"a8758ee81b9c7c24",
+"e492dd83a5366e67",
 "2026-12-04"
 ],
 "/players/leroy-cook/": [
-"2732bf3f3c782c73",
+"9fbec992b086a281",
 "2026-12-04"
 ],
 "/players/mac-jones/": [
-"05759e735c855ef0",
+"5678dbb1e216c124",
 "2026-12-04"
 ],
 "/players/marcus-spencer/": [
-"3d4edafc6f393492",
+"84ee2aaba7dd550f",
 "2026-12-04"
 ],
 "/players/mark-barron/": [
-"71d032a461287dca",
+"0bf1520bf8fe5605",
 "2026-12-04"
 ],
 "/players/mark-ingram-ii/": [
-"cf94482d0659f861",
+"98c7a5b03da4e4bd",
 "2026-12-04"
 ],
 "/players/marquis-maze/": [
-"4ada86ec18938da9",
+"394a9f3624bbec52",
 "2026-12-04"
 ],
 "/players/marty-lyons/": [
-"c3146f96f04a3bd6",
+"84801fa5651fbff6",
 "2026-12-04"
 ],
 "/players/michael-proctor/": [
-"5f41a88d5d6dce61",
+"46894d3ce9c2783b",
 "2026-12-04"
 ],
 "/players/michael-vaughn/": [
-"1479c1242fe28e2a",
+"39af8612a5702bde",
 "2026-12-04"
 ],
 "/players/mike-hall/": [
-"81af2ef6ca8cd6df",
+"75f940fe57da854c",
 "2026-12-04"
 ],
 "/players/mike-shula/": [
-"0d9a0c316d139f19",
+"a7af2c6f03315f85",
 "2026-12-04"
 ],
 "/players/minkah-fitzpatrick/": [
-"9a53efa3a76d7d31",
+"9dec61cbfc1dda40",
 "2026-12-04"
 ],
 "/players/najee-harris/": [
-"c2a18581fd45c607",
+"69f53e65cc05fc31",
 "2026-12-04"
 ],
 "/players/neal-thomas/": [
-"a2a1df8d4fcaa1b0",
+"c784dce42e39d476",
 "2026-12-04"
 ],
 "/players/o-j-howard/": [
-"df2b6c257a39f423",
+"d151252a4e37e488",
 "2026-12-04"
 ],
 "/players/ozzie-newsome/": [
-"11a0ef80aaf28a5b",
+"7c8a1457979d6410",
 "2026-12-04"
 ],
 "/players/peter-kim/": [
-"9080e3527fe92ff6",
+"e1af4ef8dc037085",
 "2026-12-04"
 ],
 "/players/philip-doyle/": [
-"5554a4447857f777",
+"f40de93c6c68b132",
 "2026-12-04"
 ],
 "/players/rashad-johnson/": [
-"525c3a715c6f6c19",
+"b54aefac5efad4b9",
 "2026-12-04"
 ],
 "/players/reuben-foster/": [
-"384020bed88badb7",
+"6a1ba03440de8510",
 "2026-12-04"
 ],
 "/players/robbie-jones/": [
-"0b61aa358bb80068",
+"ecbc45ef472ffbed",
 "2026-12-04"
 ],
 "/players/robert-lester/": [
-"c95483f392d88efc",
+"a63cac15f8aa677c",
 "2026-12-04"
 ],
 "/players/roman-harper/": [
-"7d063720a50416fa",
+"f2850b9091adca7d",
 "2026-12-04"
 ],
 "/players/ryan-coleman-williams/": [
-"9b0d27389d7fb54d",
+"cb4237a940a5bc3e",
 "2026-12-04"
 ],
 "/players/ryan-pflugner/": [
-"291a893802c7b7b4",
+"53b54a1448745921",
 "2026-12-04"
 ],
 "/players/saleem-rasheed/": [
-"7e94381a35266519",
+"aa61d2456be3042d",
 "2026-12-04"
 ],
 "/players/santonio-beard/": [
-"3a375726a43d02f2",
+"db53f28cdb4cb9b8",
 "2026-12-04"
 ],
 "/players/scott-hunter/": [
-"451016caf152d477",
+"a81e1adb42e4b87f",
 "2026-12-04"
 ],
 "/players/shaud-williams/": [
-"be573c0081c70d46",
+"b4c4168dba27db45",
 "2026-12-04"
 ],
 "/players/shaun-alexander/": [
-"3750998a61680ae8",
+"a2fd44c3e18d85f9",
 "2026-12-04"
 ],
 "/players/sherman-williams/": [
-"d3666eec0575fe82",
+"ff0b9f60d6062e58",
 "2026-12-04"
 ],
 "/players/simeon-castille/": [
-"f19aa516a6a76500",
+"cb1237a257ca97d4",
 "2026-12-04"
 ],
 "/players/siran-stacy/": [
-"3afc2a19452c1e5f",
+"8a3cea1ae0308ab6",
 "2026-12-04"
 ],
 "/players/steve-higginbotham/": [
-"07bf4445fc9f7f35",
+"1016fa74abb0ce07",
 "2026-12-04"
 ],
 "/players/t-j-yeldon/": [
-"d2e30aa9a8bad23a",
+"f73e1d1f73072a37",
 "2026-12-04"
 ],
 "/players/tim-williams/": [
-"a149980a9ae2653d",
+"26ce6d1910753634",
 "2026-12-04"
 ],
 "/players/tom-boyd/": [
-"53ac145a503ed318",
+"8b6c90c38e5d4b85",
 "2026-12-04"
 ],
 "/players/tommy-johnson/": [
-"68c7f27cc5596aab",
+"f218b3eae98dbc87",
 "2026-12-04"
 ],
 "/players/tony-nathan/": [
-"a4b1392441fef469",
+"750170bfc52ef981",
 "2026-12-04"
 ],
 "/players/trent-richardson/": [
-"892cb2dc12d028f6",
+"e576de88877a89fb",
 "2026-12-04"
 ],
 "/players/tua-tagovailoa/": [
-"3616dfb6a684e0cc",
+"0be237c1e2371592",
 "2026-12-04"
 ],
 "/players/ty-simpson/": [
-"2ccd84b2edbd1ff6",
+"7c56e721a67111ce",
 "2026-12-04"
 ],
 "/players/van-tiffin/": [
-"620bc8b539b3e20c",
+"90307238427d97b6",
 "2026-12-04"
 ],
 "/players/wallace-gilberry/": [
-"a36f6d00c84281f0",
+"67ea16ccb204969a",
 "2026-12-04"
 ],
 "/players/wayne-davis/": [
-"e9859d75b6aa513d",
+"2e064df9b40bdca8",
 "2026-12-04"
 ],
 "/players/will-anderson-jr/": [
-"2b7eefe8ebead5d2",
+"bdde5a99945df649",
 "2026-12-04"
 ],
 "/players/will-reichard/": [
-"79ff8d6cb04de590",
+"3eecbadc2aadecab",
 "2026-12-04"
 ],
 "/players/woodrow-lowe/": [
-"a2779c703552565e",
+"a04241ae18f7d7e6",
 "2026-12-04"
 ],
 "/records/": [
-"5f22da5765441609",
+"423b8d9650a32333",
 "2026-12-04"
 ],
 "/seasons/": [
-"b2f592e659fd1234",
+"955d9d443b2d2684",
 "2026-12-04"
 ],
 "/seasons/1892/": [
-"dad24ed5820038d1",
+"851c0d58a92a5d2f",
 "2026-12-04"
 ],
 "/seasons/1893/": [
-"d53919270318b28f",
+"dd35c27a1d5f44b7",
 "2026-12-04"
 ],
 "/seasons/1894/": [
-"fb5fef2b2c88fb0a",
+"49b67ffd4043a3d6",
 "2026-12-04"
 ],
 "/seasons/1895/": [
-"781c5417d5091ce5",
+"dd912d9f557114cd",
 "2026-12-04"
 ],
 "/seasons/1896/": [
-"805715c5ce532f2d",
+"53a0696979d1c397",
 "2026-12-04"
 ],
 "/seasons/1897/": [
-"54fce74d0983bfa1",
+"dbe6fd2f4ba0b8ba",
 "2026-12-04"
 ],
 "/seasons/1899/": [
-"713c97c751689ab3",
+"11866006a9b3df9b",
 "2026-12-04"
 ],
 "/seasons/1900/": [
-"88e59b580a2ac476",
+"19f2ae4367b9776c",
 "2026-12-04"
 ],
 "/seasons/1901/": [
-"450d03eb3b71f6ed",
+"7901fd025f6278b2",
 "2026-12-04"
 ],
 "/seasons/1902/": [
-"2b5702b20db50a6d",
+"7aef0d69b6f0d184",
 "2026-12-04"
 ],
 "/seasons/1903/": [
-"fb9335d996a4caee",
+"fe45a1dc6f973711",
 "2026-12-04"
 ],
 "/seasons/1904/": [
-"6e10a677aaeae148",
+"cc98ce40bedd9fc5",
 "2026-12-04"
 ],
 "/seasons/1905/": [
-"4502557c0c22a3fd",
+"a2e13e52df61a188",
 "2026-12-04"
 ],
 "/seasons/1906/": [
-"8670e88ac96ce912",
+"3b42fb4c96040106",
 "2026-12-04"
 ],
 "/seasons/1907/": [
-"c1e4c04b5fefb0bf",
+"198df6d3f9d1f675",
 "2026-12-04"
 ],
 "/seasons/1908/": [
-"719f9aa577ec02c8",
+"08a2486fe900b3b8",
 "2026-12-04"
 ],
 "/seasons/1909/": [
-"f40e503b4063a1c2",
+"9d7bce3f32368c26",
 "2026-12-04"
 ],
 "/seasons/1910/": [
-"48f9186a60b22556",
+"e47a9ba4dc0a168f",
 "2026-12-04"
 ],
 "/seasons/1911/": [
-"45a76c7a6c6e780c",
+"277aa99f4a40405d",
 "2026-12-04"
 ],
 "/seasons/1912/": [
-"5b842de88ce6ed9f",
+"071f0d8474a836ab",
 "2026-12-04"
 ],
 "/seasons/1913/": [
-"564bedb0d51729a1",
+"b337324d700e0bd9",
 "2026-12-04"
 ],
 "/seasons/1914/": [
-"a6db9979e1c37d5a",
+"a10d57ead74a7c72",
 "2026-12-04"
 ],
 "/seasons/1915/": [
-"60ff4540b299f00c",
+"11a45a7b2b82e2b5",
 "2026-12-04"
 ],
 "/seasons/1916/": [
-"da98422ffd08cc47",
+"2721e02804e0788f",
 "2026-12-04"
 ],
 "/seasons/1917/": [
-"05cfdc6c2ecb59f8",
+"45adcd75375dea86",
 "2026-12-04"
 ],
 "/seasons/1919/": [
-"3e244b663284d9f6",
+"c9e1e503d38fe6bf",
 "2026-12-04"
 ],
 "/seasons/1920/": [
-"d12b978dfab52ebe",
+"0a92bd224b837384",
 "2026-12-04"
 ],
 "/seasons/1921/": [
-"179569004bfca932",
+"5043b900a91022d1",
 "2026-12-04"
 ],
 "/seasons/1922/": [
-"f864e507a2de01ed",
+"7c53b3ab7d9de7de",
 "2026-12-04"
 ],
 "/seasons/1923/": [
-"d4ee36fe9a7176a0",
+"74872a1ee2efc3bb",
 "2026-12-04"
 ],
 "/seasons/1924/": [
-"f580881b2e52dca9",
+"ca865c8eee469ffc",
 "2026-12-04"
 ],
 "/seasons/1925/": [
-"1c3b8daffb56809d",
+"51fe9a312c2ed252",
 "2026-12-04"
 ],
 "/seasons/1926/": [
-"a776e2768dfdb6ec",
+"572ad988b09378a3",
 "2026-12-04"
 ],
 "/seasons/1927/": [
-"60ce08739e9d2c50",
+"7b182719ac02dddd",
 "2026-12-04"
 ],
 "/seasons/1928/": [
-"0403aafda68a3ef2",
+"f54ffb10bb6d91c7",
 "2026-12-04"
 ],
 "/seasons/1929/": [
-"ae5d581207419eaf",
+"dbe0bfcea494292b",
 "2026-12-04"
 ],
 "/seasons/1930/": [
-"7e18413493e1ec06",
+"223f8370316eca2c",
 "2026-12-04"
 ],
 "/seasons/1931/": [
-"00af5a41e52709b6",
+"8fae321fcca9e07c",
 "2026-12-04"
 ],
 "/seasons/1932/": [
-"6a7b794c710115fa",
+"bd92a95d81b904bf",
 "2026-12-04"
 ],
 "/seasons/1933/": [
-"b3747a612db50a3f",
+"0f45d2ac449997e6",
 "2026-12-04"
 ],
 "/seasons/1934/": [
-"31586294e3d66089",
+"00400a581ab20101",
 "2026-12-04"
 ],
 "/seasons/1935/": [
-"4fad0f59e491558d",
+"1c6dd5c5403f0b78",
 "2026-12-04"
 ],
 "/seasons/1936/": [
-"722f3acb7d1c789d",
+"5400247d01d3f8cf",
 "2026-12-04"
 ],
 "/seasons/1937/": [
-"64cc93975e38ebbc",
+"02e1350963e8ed44",
 "2026-12-04"
 ],
 "/seasons/1938/": [
-"5e6c1dced95439bc",
+"a5ed091129e551a3",
 "2026-12-04"
 ],
 "/seasons/1939/": [
-"971b615c80f6734d",
+"5c154efe2b3642a0",
 "2026-12-04"
 ],
 "/seasons/1940/": [
-"1a77e08d63a26456",
+"30f3507ceac7673c",
 "2026-12-04"
 ],
 "/seasons/1941/": [
-"90337a6f75d73125",
+"70fcaad5da501768",
 "2026-12-04"
 ],
 "/seasons/1942/": [
-"e62835a12df53585",
+"e6e4c729f7c3741e",
 "2026-12-04"
 ],
 "/seasons/1944/": [
-"487a9a5bae67a0f6",
+"07ccdc669898f08b",
 "2026-12-04"
 ],
 "/seasons/1945/": [
-"07bf4aa982aa0386",
+"5ed6da471d840dcf",
 "2026-12-04"
 ],
 "/seasons/1946/": [
-"2253a91d043f48b7",
+"08518f18ec5708b3",
 "2026-12-04"
 ],
 "/seasons/1947/": [
-"105bd041ea49db56",
+"5398c39b6858899d",
 "2026-12-04"
 ],
 "/seasons/1948/": [
-"31e523e895195405",
+"b20358433768a2aa",
 "2026-12-04"
 ],
 "/seasons/1949/": [
-"1899f334e740bc64",
+"44bf9d3de8900b84",
 "2026-12-04"
 ],
 "/seasons/1950/": [
-"b725ed58b1271124",
+"e7086974eafbf950",
 "2026-12-04"
 ],
 "/seasons/1951/": [
-"5ed0a7399e2c8ae7",
+"5236cd230dfba7bc",
 "2026-12-04"
 ],
 "/seasons/1952/": [
-"035d00750c8d666d",
+"b2421396ae921d35",
 "2026-12-04"
 ],
 "/seasons/1953/": [
-"2665bd87abc28304",
+"b3f64eeb56610f86",
 "2026-12-04"
 ],
 "/seasons/1954/": [
-"7e1847b0d1b06b14",
+"11bb72809109d82d",
 "2026-12-04"
 ],
 "/seasons/1955/": [
-"4c5b4a8d6e28ab58",
+"e48575ea0a10291e",
 "2026-12-04"
 ],
 "/seasons/1956/": [
-"e13bff3f86e7e07e",
+"dc21e54dfaaec35a",
 "2026-12-04"
 ],
 "/seasons/1957/": [
-"e7303e110ec44403",
+"0ce1391a72b58a3a",
 "2026-12-04"
 ],
 "/seasons/1958/": [
-"95f3854daec02e11",
+"8369f90f76e42815",
 "2026-12-04"
 ],
 "/seasons/1959/": [
-"36e0ce9091937ece",
+"98d874d46019fc46",
 "2026-12-04"
 ],
 "/seasons/1960/": [
-"9dab7ce590a97081",
+"a51808fca73a0641",
 "2026-12-04"
 ],
 "/seasons/1961/": [
-"59d3a833b8620759",
+"704c36a2f60a93ac",
 "2026-12-04"
 ],
 "/seasons/1962/": [
-"edc9253b4b170920",
+"a10dbb2d99ab1987",
 "2026-12-04"
 ],
 "/seasons/1963/": [
-"9ea8749fdaf2eb57",
+"197e244e696e2d60",
 "2026-12-04"
 ],
 "/seasons/1964/": [
-"12c8e4df295a44ab",
+"767e32e4d92d0e97",
 "2026-12-04"
 ],
 "/seasons/1965/": [
-"68d1dc7e4188a707",
+"cec8865b6b900e91",
 "2026-12-04"
 ],
 "/seasons/1966/": [
-"92d247348aad2dd1",
+"096f2b765ac47954",
 "2026-12-04"
 ],
 "/seasons/1967/": [
-"9f7b63b6fdeb6431",
+"31b82c09fffe427a",
 "2026-12-04"
 ],
 "/seasons/1968/": [
-"424496370e2575b1",
+"c926989062820956",
 "2026-12-04"
 ],
 "/seasons/1969/": [
-"04e50c4b83347518",
+"5f230b39b4069d2e",
 "2026-12-04"
 ],
 "/seasons/1970/": [
-"e2e8b875eeac5e73",
+"0d5851ad2bd1c5be",
 "2026-12-04"
 ],
 "/seasons/1971/": [
-"84035f2152fe2c51",
+"d30833ec94e50d2b",
 "2026-12-04"
 ],
 "/seasons/1972/": [
-"31ec23c8e0f2c181",
+"4e3dbf1560ad0a12",
 "2026-12-04"
 ],
 "/seasons/1973/": [
-"d13e00893e502555",
+"0000e9051f90a386",
 "2026-12-04"
 ],
 "/seasons/1974/": [
-"3827340c9bbfe4e8",
+"3024687a0895e356",
 "2026-12-04"
 ],
 "/seasons/1975/": [
-"5905e206399488ef",
+"fa5016cbf5b31bb2",
 "2026-12-04"
 ],
 "/seasons/1976/": [
-"e4c7ab7b25f0ccab",
+"502abd5d3b265783",
 "2026-12-04"
 ],
 "/seasons/1977/": [
-"18a4819415121987",
+"2a09d9d11aa38c6e",
 "2026-12-04"
 ],
 "/seasons/1978/": [
-"c3686655f46ea1ae",
+"b4702b6efdba7e7d",
 "2026-12-04"
 ],
 "/seasons/1979/": [
-"07c96b6238d46e6f",
+"5555bcc1cc53d51f",
 "2026-12-04"
 ],
 "/seasons/1980/": [
-"24fd60b7f85b4cee",
+"b1c6ac4169a93132",
 "2026-12-04"
 ],
 "/seasons/1981/": [
-"690baaf4f886c6a7",
+"a4820f6c50640718",
 "2026-12-04"
 ],
 "/seasons/1982/": [
-"705b1bec81d794ea",
+"396a081ee946c912",
 "2026-12-04"
 ],
 "/seasons/1983/": [
-"0b7911c76b8f0010",
+"b151fa4d3d2b6f39",
 "2026-12-04"
 ],
 "/seasons/1984/": [
-"cb5556018d4777c3",
+"2348f414cf0bc326",
 "2026-12-04"
 ],
 "/seasons/1985/": [
-"a66deb83e84d4e69",
+"288c7a9ffa8a7c25",
 "2026-12-04"
 ],
 "/seasons/1986/": [
-"39189878db91d2bf",
+"428036380d1e9686",
 "2026-12-04"
 ],
 "/seasons/1987/": [
-"d83054da9b4c7a10",
+"2069939770dd63ee",
 "2026-12-04"
 ],
 "/seasons/1988/": [
-"8d39698dfec56546",
+"3ae646016932a0ed",
 "2026-12-04"
 ],
 "/seasons/1989/": [
-"6090ed8caf57b17d",
+"3793c09ed9a8e921",
 "2026-12-04"
 ],
 "/seasons/1990/": [
-"1329b0a009eec05b",
+"3780951a09929110",
 "2026-12-04"
 ],
 "/seasons/1991/": [
-"4760df5805692415",
+"ebb765df837b6cce",
 "2026-12-04"
 ],
 "/seasons/1992/": [
-"f5d95e60312f1b4e",
+"afcf3e553a2fa9da",
 "2026-12-04"
 ],
 "/seasons/1993/": [
-"3183a3da185953b3",
+"544c734adeb8c3d2",
 "2026-12-04"
 ],
 "/seasons/1994/": [
-"df5e676c9b5da3b3",
+"5f0fa780485846f4",
 "2026-12-04"
 ],
 "/seasons/1995/": [
-"fb5f792ec4af91d9",
+"22932f553867508a",
 "2026-12-04"
 ],
 "/seasons/1996/": [
-"e531649f57c57e5d",
+"f0af870a046cc17e",
 "2026-12-04"
 ],
 "/seasons/1997/": [
-"1421c4c0dfeaefdd",
+"53869f809cabb916",
 "2026-12-04"
 ],
 "/seasons/1998/": [
-"edf1117c380ba472",
+"4e02cf596679bac2",
 "2026-12-04"
 ],
 "/seasons/1999/": [
-"19df595688d32124",
+"d4e0a7f4296cedba",
 "2026-12-04"
 ],
 "/seasons/2000/": [
-"dbb0d686b4db84fd",
+"24035310c3af6a0b",
 "2026-12-04"
 ],
 "/seasons/2001/": [
-"e93046045f0c407b",
+"379cb43f5720c8c1",
 "2026-12-04"
 ],
 "/seasons/2002/": [
-"11dcfd1eee18e19b",
+"9f3847c2a6a8df8d",
 "2026-12-04"
 ],
 "/seasons/2003/": [
-"42c6818e25e29309",
+"ae14724624096a32",
 "2026-12-04"
 ],
 "/seasons/2004/": [
-"fb1733a68742650d",
+"8f2740168306bdb7",
 "2026-12-04"
 ],
 "/seasons/2005/": [
-"be27a4c549dc5394",
+"cfb20c807a06ef63",
 "2026-12-04"
 ],
 "/seasons/2006/": [
-"30659796954d11c5",
+"c5b39c060f49ab2c",
 "2026-12-04"
 ],
 "/seasons/2007/": [
-"78f792423e9cafb7",
+"01c7f8c3975d48d8",
 "2026-12-04"
 ],
 "/seasons/2008/": [
-"3c991bc000495045",
+"9e2e3c4030f5644e",
 "2026-12-04"
 ],
 "/seasons/2009/": [
-"38961c50129f7ea0",
+"05dd7a50609c1a2c",
 "2026-12-04"
 ],
 "/seasons/2010/": [
-"fb59f847bfdd6aee",
+"3050d411b01e05bc",
 "2026-12-04"
 ],
 "/seasons/2011/": [
-"b2585baf853bc85c",
+"91d291716a984dd0",
 "2026-12-04"
 ],
 "/seasons/2012/": [
-"ea67b248087aa03c",
+"963778ce53b76578",
 "2026-12-04"
 ],
 "/seasons/2013/": [
-"eeabb8db448e340c",
+"bfa24d3844767846",
 "2026-12-04"
 ],
 "/seasons/2014/": [
-"3c5c51fa8b9d67e0",
+"0b3997a9442e88b5",
 "2026-12-04"
 ],
 "/seasons/2015/": [
-"edb804df956088f0",
+"3c2c31fea07aebe9",
 "2026-12-04"
 ],
 "/seasons/2016/": [
-"7e813c9c0944320a",
+"a3727e8c6692420e",
 "2026-12-04"
 ],
 "/seasons/2017/": [
-"921be9d98c14c04c",
+"dbca87323469b36e",
 "2026-12-04"
 ],
 "/seasons/2018/": [
-"761005eb56d581ea",
+"38c8f892deb4b85b",
 "2026-12-04"
 ],
 "/seasons/2019/": [
-"7bfe14ed72c9b848",
+"aa7f8f010c72e054",
 "2026-12-04"
 ],
 "/seasons/2020/": [
-"10de5234e4bed077",
+"99254dcd62619d5a",
 "2026-12-04"
 ],
 "/seasons/2021/": [
-"a08c9558793894d3",
+"8126cd0b7247ff45",
 "2026-12-04"
 ],
 "/seasons/2022/": [
-"4ae416d4dc0ef37c",
+"23f4729cf9a92889",
 "2026-12-04"
 ],
 "/seasons/2023/": [
-"78290ba22de0fe4c",
+"d5930e798b89fc45",
 "2026-12-04"
 ],
 "/seasons/2024/": [
-"ce7f4fc4f5603d77",
+"326e556c10d057fc",
 "2026-12-04"
 ],
 "/seasons/2025/": [
-"55569179fbf8c971",
+"7c4418cc5184ba3f",
 "2026-12-04"
 ],
 "/seasons/2026/": [
-"ecea341d1eb3d24c",
+"72816387af546d70",
+"2026-12-04"
+],
+"/sec-championships/": [
+"7ce42b4b1eaede98",
 "2026-12-04"
 ],
 "/stories/": [
-"572ed95a10430d72",
+"ba1367428b60f026",
 "2026-12-04"
 ],
 "/stories/2nd-and-26/": [
-"ae4c804cc70a7374",
+"60a17a25900916b3",
 "2026-12-04"
 ],
 "/stories/bryant-315/": [
-"a66f18723844a92f",
+"677aa43691de093b",
 "2026-12-04"
 ],
 "/stories/four-heismans/": [
-"719ac99cde9721a7",
+"038bafe7c344c068",
 "2026-12-04"
 ],
 "/stories/frank-thomas/": [
-"c0bc8540347a76c1",
+"c5357921c05bf3ee",
 "2026-12-04"
 ],
 "/stories/goal-line-stand/": [
-"903696f1e21fa0a5",
+"9cb03fc167f8c54d",
 "2026-12-04"
 ],
 "/stories/lsu-rematch-2012/": [
-"be55a5dfe00377da",
+"998d4405b57e4bf6",
 "2026-12-04"
 ],
 "/stories/mama-called/": [
-"db1614f615fae4aa",
+"f9f24c4c6c38c037",
 "2026-12-04"
 ],
 "/stories/miami-1993/": [
-"4c9a936cb14c00b5",
+"a563bdd0c8c32a9c",
 "2026-12-04"
 ],
 "/stories/rocky-block/": [
-"461bc213889c4377",
+"de333689336efffa",
 "2026-12-04"
 ],
 "/stories/rose-bowl-1926/": [
-"a19064aa9c931721",
+"b289b3e68a39f1fc",
 "2026-12-04"
 ],
 "/stories/the-process-begins/": [
-"869582362a6d6eae",
+"cced90921c6bf7ff",
 "2026-12-04"
 ],
 "/stories/wishbone-switch/": [
-"0bb96e827f9446a0",
+"e7b49ca57371f38e",
 "2026-12-04"
 ],
 "/trivia/": [
-"285f928b51285f19",
+"9bea11e3dc4db103",
 "2026-12-04"
 ],
 "/vs/": [
-"b208be87a1dab396",
+"5d15c3d517ebd8bd",
 "2026-12-04"
 ],
 "/vs/alabama-southern/": [
-"3383fc830a80b5e5",
+"4d674cc13774792b",
 "2026-12-04"
 ],
 "/vs/arkansas-state/": [
-"0177e829453b4693",
+"31cfcf675b702503",
 "2026-12-04"
 ],
 "/vs/arkansas/": [
-"ece9484a8b7943f1",
+"237507be646d68bc",
 "2026-12-04"
 ],
 "/vs/army/": [
-"82d3caa2bfea173b",
+"f2d1a659eb9728dd",
 "2026-12-04"
 ],
 "/vs/auburn/": [
-"58461ad36e9d81bc",
+"182decb099651545",
 "2026-12-04"
 ],
 "/vs/austin-peay/": [
-"2f1c41536592edac",
+"c0a2b63e6e230e91",
 "2026-12-04"
 ],
 "/vs/baylor/": [
-"2beeb2f6cb3e9df4",
+"592870fc9dab0e95",
 "2026-12-04"
 ],
 "/vs/birmingham-athletic-club/": [
-"6ff782113ffe8a18",
+"23eb3bf1042c68d6",
 "2026-12-04"
 ],
 "/vs/birmingham-high/": [
-"eb8de4df2c20db13",
+"86948948a730e55b",
 "2026-12-04"
 ],
 "/vs/birmingham-southern/": [
-"a506373f85c1186d",
+"9d51790840b3f4ea",
 "2026-12-04"
 ],
 "/vs/birmingham/": [
-"a71e7e66274d827d",
+"9d2ad5ba938ca4b7",
 "2026-12-04"
 ],
 "/vs/boston-college/": [
-"3b16376a9764a3d8",
+"8f93ea944ad1fba2",
 "2026-12-04"
 ],
 "/vs/bowling-green/": [
-"de9745a273bb517c",
+"4f6211e59e329ca6",
 "2026-12-04"
 ],
 "/vs/bryson/": [
-"4ab92d4788cbfb12",
+"249b5244810ef445",
 "2026-12-04"
 ],
 "/vs/byu/": [
-"b575cd1a31c439fd",
+"7960acc614c083cb",
 "2026-12-04"
 ],
 "/vs/california/": [
-"fbd411bdc4cbf56f",
+"3d7fbb3d1f766e05",
 "2026-12-04"
 ],
 "/vs/camp-gordon/": [
-"6c512bd8f057e788",
+"caf226992ac5e7ec",
 "2026-12-04"
 ],
 "/vs/carlisle/": [
-"080c068ddb230f65",
+"2201f25ba64abf76",
 "2026-12-04"
 ],
 "/vs/case/": [
-"6328800da2184ec4",
+"0012a4770f7f4c8b",
 "2026-12-04"
 ],
 "/vs/centre/": [
-"173c49d635205b34",
+"fc25b3a3155d6199",
 "2026-12-04"
 ],
 "/vs/charleston-southern/": [
-"78afc737ceacabce",
+"1374f9da1fbe3e80",
 "2026-12-04"
 ],
 "/vs/chattanooga/": [
-"00a89f640a4d3117",
+"414c32a9eb99ff2f",
 "2026-12-04"
 ],
 "/vs/cincinnati/": [
-"90913459c279bf88",
+"bb6f26950530669d",
 "2026-12-04"
 ],
 "/vs/citadel/": [
-"1bfbe9316a9e3962",
+"1670ea752c084411",
 "2026-12-04"
 ],
 "/vs/clemson/": [
-"afc168ec7fd54848",
+"e1f9c7d5b875e9cc",
 "2026-12-04"
 ],
 "/vs/colorado-state/": [
-"49930cc48fce5e2f",
+"48fae72b54da585e",
 "2026-12-04"
 ],
 "/vs/colorado/": [
-"e015b0ab359af16c",
+"a63689de43bf25e4",
 "2026-12-04"
 ],
 "/vs/cumberland/": [
-"74cc4bebe734ea67",
+"49b54833fdf5d7ba",
 "2026-12-04"
 ],
 "/vs/davidson/": [
-"0c25fe3757a7a9f3",
+"a504ddb1a5576a14",
 "2026-12-04"
 ],
 "/vs/delta-state/": [
-"f2d37cea14471ec9",
+"03a6dbfe9c524576",
 "2026-12-04"
 ],
 "/vs/duke/": [
-"565ce1422a5f073d",
+"c23fea26f7105afd",
 "2026-12-04"
 ],
 "/vs/duquesne/": [
-"d70a45a01481db1e",
+"73fa8cc8a218f4be",
 "2026-12-04"
 ],
 "/vs/east-carolina/": [
-"e22bbb85300dedb6",
+"b54f2092d19691b6",
 "2026-12-04"
 ],
 "/vs/eastern-illinois/": [
-"801f7b8dfc28fb9c",
+"039fbe5b59ad6382",
 "2026-12-04"
 ],
 "/vs/florida-atlantic/": [
-"29e36de29d035b53",
+"e0d17c9638a87f56",
 "2026-12-04"
 ],
 "/vs/florida-international/": [
-"dc92eda2f950fa57",
+"d6b67c6ebe714555",
 "2026-12-04"
 ],
 "/vs/florida-state/": [
-"e2462adabb8bf89c",
+"e7eb93523861b8d0",
 "2026-12-04"
 ],
 "/vs/florida/": [
-"3f021b1cc5635eeb",
+"8cb470bcb5ebffe6",
 "2026-12-04"
 ],
 "/vs/fordham/": [
-"0685cb70aaeeecf2",
+"700be58e0eb20e4c",
 "2026-12-04"
 ],
 "/vs/fresno-state/": [
-"aa57f67ff9a4d064",
+"c0735266fc610897",
 "2026-12-04"
 ],
 "/vs/furman/": [
-"08c148dfb8bcc97e",
+"1d8ff00cc338960a",
 "2026-12-04"
 ],
 "/vs/george-washington/": [
-"e1d191754bf343b5",
+"dd4b340359b8766f",
 "2026-12-04"
 ],
 "/vs/georgia-pre-flight/": [
-"9c212956217e0895",
+"d3caee224e7f4616",
 "2026-12-04"
 ],
 "/vs/georgia-southern/": [
-"2619756b6ebca91f",
+"f1244ab9311e434c",
 "2026-12-04"
 ],
 "/vs/georgia-state/": [
-"e30662c18e678f10",
+"3536e1244f0e082d",
 "2026-12-04"
 ],
 "/vs/georgia-tech/": [
-"d04e72b40dec114a",
+"350d4940cfa5df54",
 "2026-12-04"
 ],
 "/vs/georgia/": [
-"ceec9734171dbab7",
+"a4505e60438c0809",
 "2026-12-04"
 ],
 "/vs/haskell/": [
-"8ab2a4d5c9f4b3d8",
+"b71fa4f18b958648",
 "2026-12-04"
 ],
 "/vs/hawaii/": [
-"8a08daf13c066ff3",
+"b664ba86ad72df29",
 "2026-12-04"
 ],
 "/vs/houston/": [
-"76a93cd4cdf5cf8e",
+"6e82c46e6ac7c928",
 "2026-12-04"
 ],
 "/vs/illinois/": [
-"fe056aa1026febe0",
+"e06b63c7c55f3ff3",
 "2026-12-04"
 ],
 "/vs/indiana/": [
-"6fb5a5d9c3022be6",
+"35e8df1a0e72fc42",
 "2026-12-04"
 ],
 "/vs/iowa-state/": [
-"1b0dc3837bb87dd5",
+"d19afa7830c66742",
 "2026-12-04"
 ],
 "/vs/kansas-state/": [
-"30c988a54e69da44",
+"11810fc09711a96f",
 "2026-12-04"
 ],
 "/vs/keesler-field/": [
-"ba7d1f48421d1ce9",
+"d197bd00f2e41d76",
 "2026-12-04"
 ],
 "/vs/kent-state/": [
-"b2ffa42c24507558",
+"9194be9ef9ee1c93",
 "2026-12-04"
 ],
 "/vs/kentucky/": [
-"3d48e606b6bbc6d8",
+"1ea41a725047468c",
 "2026-12-04"
 ],
 "/vs/louisiana-lafayette/": [
-"9fc204293d40925c",
+"5c995252ab4d3101",
 "2026-12-04"
 ],
 "/vs/louisiana-monroe/": [
-"c7b647ca31d3c9a6",
+"f69102c31b8a4000",
 "2026-12-04"
 ],
 "/vs/louisiana-tech/": [
-"75d5c5023aa9a0a3",
+"8028359c09b426b3",
 "2026-12-04"
 ],
 "/vs/louisiana/": [
-"ce85f1f5110c0e2c",
+"c3fcae43c01f1e33",
 "2026-12-04"
 ],
 "/vs/louisville/": [
-"d3770199abe72bb9",
+"2ee5004e89b68107",
 "2026-12-04"
 ],
 "/vs/loyola-new-orleans/": [
-"ebc430570dd45371",
+"85329653a18b74f1",
 "2026-12-04"
 ],
 "/vs/lsu/": [
-"ca86218269b33562",
+"f59a5a0741a6b34a",
 "2026-12-04"
 ],
 "/vs/marion/": [
-"4dcba8960867548e",
+"bdd8ffc8be6dbd42",
 "2026-12-04"
 ],
 "/vs/maryland/": [
-"ccd543ecebc6daf0",
+"e66e9044812365d6",
 "2026-12-04"
 ],
 "/vs/maryville/": [
-"d5e5ea111c65b18b",
+"be2b0193d98a9eb1",
 "2026-12-04"
 ],
 "/vs/memphis/": [
-"ae5f68677bb21873",
+"4ec590a1d14b74a8",
 "2026-12-04"
 ],
 "/vs/mercer/": [
-"21436eef5fb6ba15",
+"99b01f2031646fff",
 "2026-12-04"
 ],
 "/vs/miami/": [
-"287e3ad1e51402b5",
+"1cb51ecfeb42d6c4",
 "2026-12-04"
 ],
 "/vs/michigan-state/": [
-"13de65fd9c4c79c4",
+"f547ccb25ce70f04",
 "2026-12-04"
 ],
 "/vs/michigan/": [
-"9f3ac77a81d4a582",
+"a762c28eda3d92d0",
 "2026-12-04"
 ],
 "/vs/middle-tennessee-state/": [
-"5daea4af05829694",
+"5744da2588cd74af",
 "2026-12-04"
 ],
 "/vs/millsaps/": [
-"023390ea7d914053",
+"321a6e2257e9be02",
 "2026-12-04"
 ],
 "/vs/minnesota/": [
-"ef0f9a5f02b117d5",
+"12990fa520e10224",
 "2026-12-04"
 ],
 "/vs/mississippi-college/": [
-"81d3b6050894ddf1",
+"2080ce476bd38e6b",
 "2026-12-04"
 ],
 "/vs/mississippi-state/": [
-"dbe6c4f6405a752c",
+"a1d930a6a2b4b5ed",
 "2026-12-04"
 ],
 "/vs/missouri/": [
-"8c4ca641083062dc",
+"8c48c9998aac9ac8",
 "2026-12-04"
 ],
 "/vs/montgomery-athletic-club/": [
-"cdec6f3eaea465ea",
+"b999e3e3dca2c248",
 "2026-12-04"
 ],
 "/vs/nashville/": [
-"2a414f5e99d7b601",
+"bf0d7328afb2a3e6",
 "2026-12-04"
 ],
 "/vs/nc-state/": [
-"28f0f7e21e45adac",
+"865339e8be25c6c7",
 "2026-12-04"
 ],
 "/vs/nebraska/": [
-"d39a979f296a17ee",
+"bbe9d3ad4c60abee",
 "2026-12-04"
 ],
 "/vs/new-mexico-state/": [
-"0b024d5ff808f09b",
+"2a5eabca61fcd4ee",
 "2026-12-04"
 ],
 "/vs/new-orleans-athletic-club/": [
-"2ce44fd889e58618",
+"c8688caf3c100a38",
 "2026-12-04"
 ],
 "/vs/north-carolina/": [
-"718dceb3e50c9e05",
+"1b37c32b0a487897",
 "2026-12-04"
 ],
 "/vs/north-texas/": [
-"af17849b7eab8486",
+"7e0bfc8c2a8f64ee",
 "2026-12-04"
 ],
 "/vs/northern-illinois/": [
-"01d0d285d549ed48",
+"9f7b89dcc8ec6e81",
 "2026-12-04"
 ],
 "/vs/notre-dame/": [
-"a03ed4584450724e",
+"e7ff8c6984ec1854",
 "2026-12-04"
 ],
 "/vs/oglethorpe/": [
-"631f4750b2db7771",
+"f0e90e4c9c5c5765",
 "2026-12-04"
 ],
 "/vs/ohio-am-corp/": [
-"af5b954ea96d96a6",
+"335b7f5a290c342c",
 "2026-12-04"
 ],
 "/vs/ohio-state/": [
-"6c7aac9723ddaca5",
+"6f2bef447d92a302",
 "2026-12-04"
 ],
 "/vs/oklahoma-state/": [
-"e422cea41f949574",
+"8d6dd3a698e96dff",
 "2026-12-04"
 ],
 "/vs/oklahoma/": [
-"aacce0f335772ec6",
+"a804a0883d155ad5",
 "2026-12-04"
 ],
 "/vs/ole-miss/": [
-"2d5ee028e017ffef",
+"6443724f3d3d8032",
 "2026-12-04"
 ],
 "/vs/penn-state/": [
-"47f56228aa5247e9",
+"f6dc31b23889e671",
 "2026-12-04"
 ],
 "/vs/pennsylvania/": [
-"68cbfb29dbbadf53",
+"c01f35e4627d7ad1",
 "2026-12-04"
 ],
 "/vs/pensacola-a-c/": [
-"87a2cb13fb9efaaf",
+"3eccadc44a5e5789",
 "2026-12-04"
 ],
 "/vs/pensacola-nas/": [
-"35add8234b143412",
+"caf1528517f61005",
 "2026-12-04"
 ],
 "/vs/rhodes/": [
-"aa4c10c662694239",
+"e76ebbbd049d50b9",
 "2026-12-04"
 ],
 "/vs/rice/": [
-"191099303ac3a984",
+"e179eb872ea5ae0e",
 "2026-12-04"
 ],
 "/vs/richmond/": [
-"4288de49b9e84f65",
+"61d1f0b2d5393f76",
 "2026-12-04"
 ],
 "/vs/rutgers/": [
-"0e890605e4162b55",
+"855d0eafdbc6a0fd",
 "2026-12-04"
 ],
 "/vs/samford/": [
-"b913f466fd8a50cb",
+"e13b9ac050f12fb6",
 "2026-12-04"
 ],
 "/vs/san-jose-state/": [
-"ae4ca68fd9040a37",
+"9e31594020faa9a9",
 "2026-12-04"
 ],
 "/vs/sewanee/": [
-"88fbf71e9a02a752",
+"4e0b5d884948f085",
 "2026-12-04"
 ],
 "/vs/smu/": [
-"8b3370e946eaa82d",
+"16ec4fa5539b31ac",
 "2026-12-04"
 ],
 "/vs/south-carolina/": [
-"a283458bbfcd1aec",
+"0c99cb0bdb701db9",
 "2026-12-04"
 ],
 "/vs/south-florida/": [
-"6b3b469971f05219",
+"ce27361058e52fc4",
 "2026-12-04"
 ],
 "/vs/southern-military-academy/": [
-"c2094e824e87e935",
+"81e4690b5e0fc581",
 "2026-12-04"
 ],
 "/vs/southern-miss/": [
-"b84d93b07a40cfdd",
+"ea01bf70c4d0837d",
 "2026-12-04"
 ],
 "/vs/spring-hill/": [
-"6944062d873778bf",
+"bd5ccbb168a1355d",
 "2026-12-04"
 ],
 "/vs/st-mary-s/": [
-"4527cf6348c8730c",
+"9a25e19df0ebe025",
 "2026-12-04"
 ],
 "/vs/stanford/": [
-"9bb50405b95164f0",
+"a4432b9c54769d0f",
 "2026-12-04"
 ],
 "/vs/syracuse/": [
-"b51bb21d5719d215",
+"fa03c23ddb84977b",
 "2026-12-04"
 ],
 "/vs/tampa/": [
-"bf04434d69e7bd0f",
+"9c5df9216cd83ba2",
 "2026-12-04"
 ],
 "/vs/taylor-school/": [
-"4a7f3208d30ed988",
+"05bcdae098607ddc",
 "2026-12-04"
 ],
 "/vs/tcu/": [
-"634a8263f658556e",
+"9c6866f417b559c7",
 "2026-12-04"
 ],
 "/vs/temple/": [
-"763d0a906c2b1f87",
+"a51ab0de942a2d0f",
 "2026-12-04"
 ],
 "/vs/tennessee/": [
-"8c3480c66489ae3f",
+"3dc33a71fd9ee9d5",
 "2026-12-04"
 ],
 "/vs/texas-aandm/": [
-"2153119038d51488",
+"f92059c8dacb1bf6",
 "2026-12-04"
 ],
 "/vs/texas-tech/": [
-"f4db8c4c3e6d67e6",
+"9335987d0ec1afcc",
 "2026-12-04"
 ],
 "/vs/texas/": [
-"7339a220fa369c65",
+"489afc6d24714ce1",
 "2026-12-04"
 ],
 "/vs/tulane/": [
-"aaa7c211edb4c223",
+"d385417126b07ff0",
 "2026-12-04"
 ],
 "/vs/tulsa/": [
-"f2526e35cc90b878",
+"165b9aeaa2856362",
 "2026-12-04"
 ],
 "/vs/tuscaloosa-athletic-club/": [
-"bbbe12206f6f5701",
+"da23afbe11d558a8",
 "2026-12-04"
 ],
 "/vs/ucf/": [
-"f51cd93effe53ad4",
+"cab5f290e90ad4af",
 "2026-12-04"
 ],
 "/vs/ucla/": [
-"50fdf259c9e6b40d",
+"8009baea4d53b689",
 "2026-12-04"
 ],
 "/vs/union-tennessee/": [
-"13a5c6d6908a9802",
+"1b43443a966c15ca",
 "2026-12-04"
 ],
 "/vs/usc/": [
-"bb635997039e7e07",
+"2100b5805e573ddc",
 "2026-12-04"
 ],
 "/vs/utah-state/": [
-"0f45c75480c48738",
+"cc42b02227a728b9",
 "2026-12-04"
 ],
 "/vs/utah/": [
-"b206571b56a8768b",
+"ed6a24b79d926ae0",
 "2026-12-04"
 ],
 "/vs/utep/": [
-"c816ec61c646992e",
+"3f93ad04368b42ee",
 "2026-12-04"
 ],
 "/vs/vanderbilt/": [
-"f4f587982b9e28b9",
+"3ce6c93d82d0c30b",
 "2026-12-04"
 ],
 "/vs/villanova/": [
-"1f9ff991752374df",
+"c1aab83d9231e2bc",
 "2026-12-04"
 ],
 "/vs/virginia-tech/": [
-"84537df37fe5a384",
+"b5baf26e287d6322",
 "2026-12-04"
 ],
 "/vs/washington-and-lee/": [
-"6094cf6743b788f6",
+"49026797a09d30de",
 "2026-12-04"
 ],
 "/vs/washington-state/": [
-"153be3a3350612e3",
+"8cf36dc328421b6c",
 "2026-12-04"
 ],
 "/vs/washington/": [
-"3b7f47ba5c14803d",
+"63ac1a39e78f79ab",
 "2026-12-04"
 ],
 "/vs/west-virginia/": [
-"df99db000907e3f0",
+"39cabf39d850e19f",
 "2026-12-04"
 ],
 "/vs/western-carolina/": [
-"6e13f9f5bf94d487",
+"be54c8fc6e5e6bec",
 "2026-12-04"
 ],
 "/vs/western-kentucky/": [
-"0d1cedadfd736c4e",
+"d8d9e85f52b4f1e1",
 "2026-12-04"
 ],
 "/vs/wetumpka/": [
-"3b50e537bf762125",
+"5fecb901ec46cb69",
 "2026-12-04"
 ],
 "/vs/wichita-state/": [
-"d1122416413b804d",
+"b801dc382bd2b13b",
 "2026-12-04"
 ],
 "/vs/wisconsin/": [
-"7d3fc4580e536977",
+"216fe03aa3c01fd3",
 "2026-12-04"
 ]
 }
