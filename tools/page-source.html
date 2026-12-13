@@ -712,7 +712,7 @@ const nd=ALL.filter(g=>g.flag===1).length,nu=ALL.filter(g=>g.flag===2).length;
 $("note").textContent=`Every game from 1892 through the most recent Saturday. Results from 1902 on come from James Howell's college football scores archive; 1892–1901 come from Wikipedia's season pages, and 2026 results are checked against at least two live score sources. Win–loss totals match the season table for every year. ${nd} games are marked ◆ where the source lists the score as disputed, and ${nu} marked ? is not yet verified there.`;
 
 /* game week: the next game on the 2026 schedule */
-const SCHED=[["2026-09-05","East Carolina","H"],["2026-09-12","Kentucky","A"],["2026-09-19","Florida State","H"],["2026-09-26","South Carolina","H"],["2026-10-03","Mississippi State","A"],["2026-10-10","Georgia","H"],["2026-10-17","Tennessee","A"],["2026-10-24","Texas A&M","H"],["2026-11-07","LSU","A"],["2026-11-14","Vanderbilt","A"],["2026-11-21","Chattanooga","H"],["2026-11-28","Auburn","H"]];
+const SCHED=[["2026-09-05","East Carolina","H"],["2026-09-12","Kentucky","A"],["2026-09-19","Florida State","H"],["2026-09-26","South Carolina","H"],["2026-10-03","Mississippi State","A"],["2026-10-10","Georgia","H"],["2026-10-17","Tennessee","A"],["2026-10-24","Texas A&M","H"],["2026-11-07","LSU","A"],["2026-11-14","Vanderbilt","A"],["2026-11-21","Chattanooga","H"],["2026-11-28","Auburn","H"],["2026-12-18","Cincinnati","N"]];
 (()=>{
  const today=new Date().toISOString().slice(0,10);
  const next=SCHED.find(s=>s[0]>=today);
@@ -891,12 +891,14 @@ drawRec();
 $("heis").innerHTML=HEISMAN.map(([n,y])=>`<a class="pl" href="${PURL(n)}"><span>${y} · ${n}</span></a>`).join("");
 
 /* NEWS:START (refreshed by the Sunday task: 3–6 items, facts only, written in our own words, each with its source) */
-const NEWS_UPDATED="2026-12-06";
+const NEWS_UPDATED="2026-12-13";
 const NEWS=[
- {t:"Bowl watch",h:"Alabama has pushed the SEC to let it play in the Gasparilla Bowl in Tampa on Dec. 18 rather than a higher-tier SEC bowl, per On3 via the Tuscaloosa News",s:"Tuscaloosa News",u:"https://sports.yahoo.com/college-football/articles/alabama-football-wants-gasparilla-bowl-220134822.html"},
- {t:"Bowl watch",h:"AD Greg Byrne called reports that Alabama threatened to opt out of a bowl \"100% inaccurate\" and said bowl news would come Dec. 6, per the Tuscaloosa News",s:"Tuscaloosa News",u:"https://sports.yahoo.com/college-football/articles/alabama-football-wants-gasparilla-bowl-220134822.html"},
- {t:"Rankings",h:"Alabama dropped seven spots to No. 13 in the AP Top 25 after the Iron Bowl, while Auburn entered the poll at No. 25, per the AP",s:"AP via AJC",u:"https://www.ajc.com/news/2026/11/ap-top-25-live-updates-alabama-falls-to-no-13-on-auburn-loss-ahead-of-the-college-football-playoff/"},
- {t:"Postgame",h:"Kalen DeBoer said \"It all starts with me\" after the Auburn loss and called an early second-half timeout a wasted one, per AL.com",s:"AL.com",u:"https://sports.yahoo.com/college-football/articles/kalen-deboer-talks-play-calling-044638818.html"}
+ {t:"Kickoff",h:"The Gasparilla Bowl vs. Cincinnati kicks off Friday, Dec. 18 at 1:30 p.m. CT on ESPN at Raymond James Stadium in Tampa, per the Tuscaloosa News",s:"Tuscaloosa News",u:"https://sports.yahoo.com/college-football/articles/alabama-football-makes-gasparilla-bowl-193715105.html"},
+ {t:"Coaching",h:"Kalen DeBoer said he is staying at Alabama and is \"fully committed\" to the Tide after Michigan's coaching job opened, per Yahoo Sports",s:"Yahoo Sports",u:"https://sports.yahoo.com/college-football/breaking-news/article/kalen-deboer-to-stay-at-alabama-despite-michigan-interest-oc-ryan-grubb-is-fired-020530379.html"},
+ {t:"Staff",h:"Alabama announced it has parted ways with offensive coordinator Ryan Grubb, per Yahoo Sports",s:"Yahoo Sports",u:"https://sports.yahoo.com/college-football/breaking-news/article/kalen-deboer-to-stay-at-alabama-despite-michigan-interest-oc-ryan-grubb-is-fired-020530379.html"},
+ {t:"Opt-out",h:"Receiver Ryan Coleman-Williams will skip the bowl and enter the 2027 NFL draft after 2,118 career receiving yards, per the Tuscaloosa News",s:"Tuscaloosa News",u:"https://sports.yahoo.com/nfl/articles/ryan-coleman-williams-2027-nfl-164133018.html"},
+ {t:"Transfer portal",h:"Backup quarterback Austin Mack has entered the transfer portal with one season of eligibility left, per ESPN's Pete Thamel via Saturday Down South",s:"Saturday Down South",u:"https://www.saturdaydownsouth.com/news/college-football/austin-mack-plans-to-enter-transfer-portal-per-cfb-insider/"},
+ {t:"Bowl week",h:"DeBoer said \"it was never a question\" whether Alabama would play in a bowl, calling it a chance to showcase the 2026 group one last time, per SDS",s:"Saturday Down South",u:"https://www.saturdaydownsouth.com/news/college-football/kalen-deboer-says-alabama-playing-bowl-game-was-never-a-question/"}
 ];
 /* NEWS:END */
 /* ===== game-day layer ===== */
