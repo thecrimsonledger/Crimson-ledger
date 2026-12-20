@@ -1,11 +1,11 @@
 {
 "/": [
-"193632eb86b23ab1",
-"2026-12-13"
+"020057356d483f57",
+"2026-12-20"
 ],
 "/bowls/": [
-"a6e8ac20b06bcb53",
-"2026-12-04"
+"113ef1ffc110a618",
+"2026-12-20"
 ],
 "/bowls/bluebonnet-bowl/": [
 "d25779c7a9466bcf",
@@ -56,8 +56,8 @@
 "2026-12-04"
 ],
 "/coaches/": [
-"2e56de12eafa135e",
-"2026-12-04"
+"c1a05c1a2ccaf472",
+"2026-12-20"
 ],
 "/coaches/bear-bryant/": [
 "4cf26e35e778914d",
@@ -100,8 +100,8 @@
 "2026-12-04"
 ],
 "/coaches/kalen-deboer/": [
-"c851bdd644ae07a7",
-"2026-12-04"
+"ca6e94fda2bbe120",
+"2026-12-20"
 ],
 "/coaches/mike-dubose/": [
 "28e6a0f9c1ddc1bd",
@@ -132,12 +132,12 @@
 "2026-12-04"
 ],
 "/coaches/xen-c-scott/": [
-"b73627f729aa12e8",
-"2026-12-04"
+"bf0080d49613f583",
+"2026-12-20"
 ],
 "/games/": [
-"192b293737f9c0f1",
-"2026-12-13"
+"3d4e7fd0cf1e5c9e",
+"2026-12-20"
 ],
 "/iron-bowl/": [
 "80c0c3f6bcec5695",
@@ -148,8 +148,8 @@
 "2026-12-04"
 ],
 "/on-this-day/": [
-"c111597a0d76d21d",
-"2026-12-04"
+"c242e5398732745d",
+"2026-12-20"
 ],
 "/on-this-day/august-27/": [
 "24e9c7adcf01f6df",
@@ -180,12 +180,16 @@
 "2026-12-04"
 ],
 "/on-this-day/december-17/": [
-"b5b4ebd99fc19c40",
-"2026-12-04"
+"9ead604d214a4c2b",
+"2026-12-20"
+],
+"/on-this-day/december-18/": [
+"33a58ac7202359e8",
+"2026-12-20"
 ],
 "/on-this-day/december-19/": [
-"23ab4698b678947c",
-"2026-12-04"
+"d04318f2d8bb0474",
+"2026-12-20"
 ],
 "/on-this-day/december-2/": [
 "672e7d9639390b3a",
@@ -644,524 +648,520 @@
 "2026-12-04"
 ],
 "/players/": [
-"f5fb10700bcf9cbf",
-"2026-12-04"
+"fe11470c591d90bf",
+"2026-12-20"
 ],
 "/players/a-j-mccarron/": [
-"d95dfdd74117ce2e",
-"2026-12-04"
+"90aabc8add9ffd3c",
+"2026-12-20"
 ],
 "/players/adam-griffith/": [
-"587434a60c214e3c",
-"2026-12-04"
+"39588f2e1b333f14",
+"2026-12-20"
 ],
 "/players/al-lary/": [
-"bace3118a1f2aa15",
-"2026-12-04"
+"c4389d176f18374e",
+"2026-12-20"
 ],
 "/players/amari-cooper/": [
-"d769937141165125",
-"2026-12-04"
+"794c25e076218586",
+"2026-12-20"
 ],
 "/players/andrew-zow/": [
-"a25dd7e3b6e1cc1b",
-"2026-12-04"
+"90d8671fbe33e867",
+"2026-12-20"
 ],
 "/players/andy-pappanastos/": [
-"d441f7f957a993fc",
-"2026-12-04"
+"d9993b71c0531780",
+"2026-12-20"
 ],
 "/players/antonio-langham/": [
-"bdfa2b5903958e33",
-"2026-12-04"
+"feefb1f838aae2b3",
+"2026-12-20"
 ],
 "/players/antwan-odom/": [
-"93575650cc54f200",
-"2026-12-04"
+"c8a514e6ad54a3ff",
+"2026-12-20"
 ],
 "/players/ardarius-stewart/": [
-"d2e32ba792d9e67f",
-"2026-12-04"
+"26a8bac121355b02",
+"2026-12-20"
 ],
 "/players/austin-mack/": [
-"a64b92550d28a76f",
-"2026-12-04"
+"32a977ffe563bae6",
+"2026-12-20"
 ],
 "/players/blake-sims/": [
-"3ca17bd67284a61d",
-"2026-12-04"
+"950bc99e6aa43ad5",
+"2026-12-20"
 ],
 "/players/bobby-humphrey/": [
-"ce13ff96126b3af4",
-"2026-12-04"
+"c27f6a9356908b21",
+"2026-12-20"
 ],
 "/players/bobby-marlow/": [
-"46598f19952ce9d9",
-"2026-12-04"
+"a993706c65ce2b5a",
+"2026-12-20"
 ],
 "/players/bobby-wilson/": [
-"3b0c48b4d01e129d",
-"2026-12-04"
+"a5122967cbfa434d",
+"2026-12-20"
 ],
 "/players/brian-bostick/": [
-"74bfd1b73cbb8cb0",
-"2026-12-04"
+"623e2b644851fdf2",
+"2026-12-20"
 ],
 "/players/brian-robinson-jr/": [
-"3665edd679d0c866",
-"2026-12-04"
+"986a6f42cd47fcb7",
+"2026-12-20"
 ],
 "/players/brodie-croyle/": [
-"9c97f94bdd16b3e6",
-"2026-12-04"
+"1a0c909e3de00595",
+"2026-12-20"
 ],
 "/players/bryce-young/": [
-"04a76fc6d934dd60",
-"2026-12-04"
+"3c0592ff80df551b",
+"2026-12-20"
 ],
 "/players/c-j-mosley/": [
-"ca2a217976756e1e",
-"2026-12-04"
+"ed4b095810c5ca22",
+"2026-12-20"
 ],
 "/players/cade-foster/": [
-"9447d38b30bf1997",
-"2026-12-04"
+"c96f497d82bd2065",
+"2026-12-20"
 ],
 "/players/calvin-ridley/": [
-"5e514720293db8f4",
-"2026-12-04"
+"29c510b173d6bbc1",
+"2026-12-20"
 ],
 "/players/conor-talty/": [
-"f25e455111586820",
-"2026-12-04"
+"5afac90a99f0865e",
+"2026-12-20"
 ],
 "/players/cornelius-bennett/": [
-"e9ce2ff05df67250",
-"2026-12-04"
+"5b0de41e870d0393",
+"2026-12-20"
 ],
 "/players/cotton-clark/": [
-"095dff27b861c335",
-"2026-12-04"
+"585f8a1c206d41e9",
+"2026-12-20"
 ],
 "/players/d-j-hall/": [
-"c02b753ba0dd0f7d",
-"2026-12-04"
+"bd3fb42c3bf42d68",
+"2026-12-20"
 ],
 "/players/dallas-turner/": [
-"0a21dfb3fee26da2",
-"2026-12-04"
+"b01d58bc0841ec88",
+"2026-12-20"
 ],
 "/players/damien-harris/": [
-"ee4cca05d728428c",
-"2026-12-04"
+"29971df47b37f07d",
+"2026-12-20"
 ],
 "/players/damien-jeffries/": [
-"85525e31e3cbe574",
-"2026-12-04"
+"881c215f80b9fe2c",
+"2026-12-20"
 ],
 "/players/darrell-blackburn/": [
-"338ffecd38a0f53c",
-"2026-12-04"
+"54133cdccb366225",
+"2026-12-20"
 ],
 "/players/david-bailey/": [
-"fb0b5b9d07b55909",
-"2026-12-04"
+"4485855a0df6b333",
+"2026-12-20"
 ],
 "/players/david-casteal/": [
-"769763464a621b55",
-"2026-12-04"
+"3bb65def181bc860",
+"2026-12-20"
 ],
 "/players/david-palmer/": [
-"d96424c0fa6136d2",
-"2026-12-04"
+"2932690f5ec8b8fb",
+"2026-12-20"
 ],
 "/players/demeco-ryans/": [
-"2300b937f88b0ffd",
-"2026-12-04"
+"4ef3e81e2eb6c31f",
+"2026-12-20"
 ],
 "/players/dennis-homan/": [
-"455e7fba44ba945a",
-"2026-12-04"
+"172f3c107d861abe",
+"2026-12-20"
 ],
 "/players/derrick-henry/": [
-"a61ecddc9d762599",
-"2026-12-04"
+"a22985cc569f76cb",
+"2026-12-20"
 ],
 "/players/derrick-thomas/": [
-"172abb17b190c66a",
-"2026-12-04"
+"a077a9941aeefc0c",
+"2026-12-20"
 ],
 "/players/devonta-smith/": [
-"4073525010019036",
-"2026-12-04"
+"3473ea6816e15ad7",
+"2026-12-20"
 ],
 "/players/dicky-thompson/": [
-"3d36a506428f22ea",
-"2026-12-04"
+"70d25a97514d9cb5",
+"2026-12-20"
 ],
 "/players/eddie-lacy/": [
-"7f54858bb28180c7",
-"2026-12-04"
+"033534e8c3ce4b66",
+"2026-12-20"
 ],
 "/players/emanuel-king/": [
-"1fb6f06a07a4efdf",
-"2026-12-04"
+"13dae6e108e34935",
+"2026-12-20"
 ],
 "/players/eric-curry/": [
-"b29b25869cf14e04",
-"2026-12-04"
+"2094be173a60231f",
+"2026-12-20"
 ],
 "/players/freddie-milons/": [
-"64e5b81ffd1c2d87",
-"2026-12-04"
+"f3e9e3d88e6a4840",
+"2026-12-20"
 ],
 "/players/gary-hollingsworth/": [
-"211f30bae53e3a8b",
-"2026-12-04"
+"4011a3992c0ff8d7",
+"2026-12-20"
 ],
 "/players/george-teague/": [
-"ce938bcb7e67ad66",
-"2026-12-04"
+"c0665b23c125f2d0",
+"2026-12-20"
 ],
 "/players/glen-coffee/": [
-"24f18f9f2724569e",
-"2026-12-04"
+"65c7ebd10fd250c5",
+"2026-12-20"
 ],
 "/players/greg-mcelroy/": [
-"51cd3a8baa6c44ee",
-"2026-12-04"
+"69e3733883a34328",
+"2026-12-20"
 ],
 "/players/harry-gilmer/": [
-"1ecb8a4d9ea37f64",
-"2026-12-04"
+"2b2b8a9a61065b94",
+"2026-12-20"
 ],
 "/players/henry-ruggs-iii/": [
-"a74c5952a3e77e69",
-"2026-12-04"
+"ac716e67982c6e97",
+"2026-12-20"
 ],
 "/players/hootie-ingram/": [
-"294825e606b62000",
-"2026-12-04"
+"2e594945db629e2e",
+"2026-12-20"
 ],
 "/players/isaiah-horton/": [
-"13a4cbcef6bd84c9",
-"2026-12-04"
+"66b490846e9bc78a",
+"2026-12-20"
 ],
 "/players/jake-coker/": [
-"64e6e27ae3feb8d5",
-"2026-12-04"
+"af3482877c3dde8b",
+"2026-12-20"
 ],
 "/players/jalen-hurts/": [
-"203b78f8e37fbf0d",
-"2026-12-04"
+"61a6a231f1cb3f83",
+"2026-12-20"
 ],
 "/players/jalen-milroe/": [
-"739918aff8877faa",
-"2026-12-04"
+"ce7be74601fbd627",
+"2026-12-20"
 ],
 "/players/jameson-williams/": [
-"a44d8fdd1ed575af",
-"2026-12-04"
-],
-"/players/jamie-christensen/": [
-"d58fd3ca33b05244",
-"2026-12-04"
+"adbfb1774e2efef7",
+"2026-12-20"
 ],
 "/players/jarret-johnson/": [
-"d1e86a26f7c8ab3c",
-"2026-12-04"
+"59b861c86a78a4e4",
+"2026-12-20"
 ],
 "/players/jay-barker/": [
-"3c828f33b8f5fbab",
-"2026-12-04"
+"12a40c71c5f20f48",
+"2026-12-20"
 ],
 "/players/jaylen-waddle/": [
-"f3cb0ec569bbe3f0",
-"2026-12-04"
+"a9323053c675c373",
+"2026-12-20"
 ],
 "/players/jeremiah-castille/": [
-"24e736916d45aa2d",
-"2026-12-04"
+"219b55f7849cf677",
+"2026-12-20"
 ],
 "/players/jeremy-nunley/": [
-"1b0f56024db651d7",
-"2026-12-04"
+"8297fb18515303ab",
+"2026-12-20"
 ],
 "/players/jeremy-shelley/": [
-"8164ebbf7292dbda",
-"2026-12-04"
+"4d03213ce1f056a0",
+"2026-12-20"
 ],
 "/players/jerry-jeudy/": [
-"2e9db6a700f26c0f",
-"2026-12-04"
+"58fd92cc618a14d9",
+"2026-12-20"
 ],
 "/players/jihaad-campbell/": [
-"84a1c6077b18cd73",
-"2026-12-04"
+"25d24ab0259936c4",
+"2026-12-20"
 ],
 "/players/john-copeland/": [
-"5364976717f94cfb",
-"2026-12-04"
+"8276589bd68a43ef",
+"2026-12-20"
 ],
 "/players/john-mangum/": [
-"115fe112622d2697",
-"2026-12-04"
+"f18b0b9190eb151c",
+"2026-12-20"
 ],
 "/players/john-metchie-iii/": [
-"6f96b6b8ca1de317",
-"2026-12-04"
+"4bcc28e6f86de051",
+"2026-12-20"
 ],
 "/players/john-parker-wilson/": [
-"c3da5d24081da95e",
-"2026-12-04"
+"3984c13143f491bd",
+"2026-12-20"
 ],
 "/players/johnny-musso/": [
-"2d3164468c27b547",
-"2026-12-04"
+"aab7ed1fe8555a80",
+"2026-12-20"
 ],
 "/players/jonathan-allen/": [
-"f31c3ba28b715e88",
-"2026-12-04"
+"05fad0024fc2c432",
+"2026-12-20"
 ],
 "/players/joseph-bulovas/": [
-"bcffd967a160355c",
-"2026-12-04"
+"e292f67209071031",
+"2026-12-20"
 ],
 "/players/julio-jones/": [
-"d234570fd11e16c3",
-"2026-12-04"
+"a74821b22019a008",
+"2026-12-20"
 ],
 "/players/keelon-russell/": [
-"a049c6f48791aff1",
-"2026-12-04"
+"5136d3c1f3d214ce",
+"2026-12-20"
 ],
 "/players/keith-mccants/": [
-"714f5a45ccbba527",
-"2026-12-04"
+"a771ced22006aa25",
+"2026-12-20"
 ],
 "/players/kenneth-darby/": [
-"05402db6cad63587",
-"2026-12-04"
+"f91ac1fa3f49ece1",
+"2026-12-20"
 ],
 "/players/kermit-kendrick/": [
-"f4adf5bbcfcaafb8",
-"2026-12-04"
+"b69e0a2a0980a265",
+"2026-12-20"
 ],
 "/players/kevin-jackson/": [
-"aeb64497d71c5ca4",
-"2026-12-04"
+"a983749e0cdda187",
+"2026-12-20"
 ],
 "/players/kindal-moorehead/": [
-"ac2de8ebd29a4901",
-"2026-12-04"
+"8f25a5814ba4ba26",
+"2026-12-20"
 ],
 "/players/lee-roy-jordan/": [
-"f0d06129cc017242",
-"2026-12-04"
+"ab97ff593c66c561",
+"2026-12-20"
 ],
 "/players/leigh-tiffin/": [
-"e492dd83a5366e67",
-"2026-12-04"
+"3194905248bff1f1",
+"2026-12-20"
 ],
 "/players/leroy-cook/": [
-"9fbec992b086a281",
-"2026-12-04"
+"92d978016fa236ef",
+"2026-12-20"
 ],
 "/players/mac-jones/": [
-"5678dbb1e216c124",
-"2026-12-04"
+"7c0b99183df5d354",
+"2026-12-20"
 ],
 "/players/marcus-spencer/": [
-"84ee2aaba7dd550f",
-"2026-12-04"
+"549055c1463c3304",
+"2026-12-20"
 ],
 "/players/mark-barron/": [
-"0bf1520bf8fe5605",
-"2026-12-04"
+"bab7891e0f7975b2",
+"2026-12-20"
 ],
 "/players/mark-ingram-ii/": [
-"98c7a5b03da4e4bd",
-"2026-12-04"
+"0f496d06d276c7ee",
+"2026-12-20"
 ],
 "/players/marquis-maze/": [
-"394a9f3624bbec52",
-"2026-12-04"
+"da24ff61155694e4",
+"2026-12-20"
 ],
 "/players/marty-lyons/": [
-"84801fa5651fbff6",
-"2026-12-04"
+"0f1d96b109d12a4a",
+"2026-12-20"
 ],
 "/players/michael-proctor/": [
-"46894d3ce9c2783b",
-"2026-12-04"
+"74c333b76583e371",
+"2026-12-20"
 ],
 "/players/michael-vaughn/": [
-"39af8612a5702bde",
-"2026-12-04"
+"85e45b04981f0b63",
+"2026-12-20"
 ],
 "/players/mike-hall/": [
-"75f940fe57da854c",
-"2026-12-04"
+"7acee704bc0554cc",
+"2026-12-20"
 ],
 "/players/mike-shula/": [
-"a7af2c6f03315f85",
-"2026-12-04"
+"df550760d9399289",
+"2026-12-20"
 ],
 "/players/minkah-fitzpatrick/": [
-"9dec61cbfc1dda40",
-"2026-12-04"
+"8dc379fa274d78a0",
+"2026-12-20"
 ],
 "/players/najee-harris/": [
-"69f53e65cc05fc31",
-"2026-12-04"
+"2c805c18092fc69e",
+"2026-12-20"
 ],
 "/players/neal-thomas/": [
-"c784dce42e39d476",
-"2026-12-04"
+"c6497a030e99c508",
+"2026-12-20"
 ],
 "/players/o-j-howard/": [
-"d151252a4e37e488",
-"2026-12-04"
+"cadc492b5c31d6de",
+"2026-12-20"
 ],
 "/players/ozzie-newsome/": [
-"7c8a1457979d6410",
-"2026-12-04"
+"de876edba5d6c543",
+"2026-12-20"
 ],
 "/players/peter-kim/": [
-"e1af4ef8dc037085",
-"2026-12-04"
+"b1c2688dd139c4e3",
+"2026-12-20"
 ],
 "/players/philip-doyle/": [
-"f40de93c6c68b132",
-"2026-12-04"
+"925d0ade66060672",
+"2026-12-20"
 ],
 "/players/rashad-johnson/": [
-"b54aefac5efad4b9",
-"2026-12-04"
+"be52b46bca832bff",
+"2026-12-20"
 ],
 "/players/reuben-foster/": [
-"6a1ba03440de8510",
-"2026-12-04"
+"9df3992cfb5679fe",
+"2026-12-20"
 ],
 "/players/robbie-jones/": [
-"ecbc45ef472ffbed",
-"2026-12-04"
+"3ef606f6ad03fc5f",
+"2026-12-20"
 ],
 "/players/robert-lester/": [
-"a63cac15f8aa677c",
-"2026-12-04"
+"7f3c05bcc49d24cf",
+"2026-12-20"
 ],
 "/players/roman-harper/": [
-"f2850b9091adca7d",
-"2026-12-04"
+"006ef62e4e780db5",
+"2026-12-20"
 ],
 "/players/ryan-coleman-williams/": [
-"cb4237a940a5bc3e",
-"2026-12-04"
+"6d762d1af2c4a56c",
+"2026-12-20"
 ],
 "/players/ryan-pflugner/": [
-"53b54a1448745921",
-"2026-12-04"
+"6dfd22043476ad70",
+"2026-12-20"
 ],
 "/players/saleem-rasheed/": [
-"aa61d2456be3042d",
-"2026-12-04"
+"f606a03e5636fad7",
+"2026-12-20"
 ],
 "/players/santonio-beard/": [
-"db53f28cdb4cb9b8",
-"2026-12-04"
+"c425cfd9d43703d9",
+"2026-12-20"
 ],
 "/players/scott-hunter/": [
-"a81e1adb42e4b87f",
-"2026-12-04"
+"dedf7389fc571f54",
+"2026-12-20"
 ],
 "/players/shaud-williams/": [
-"b4c4168dba27db45",
-"2026-12-04"
+"d372a227aeb78783",
+"2026-12-20"
 ],
 "/players/shaun-alexander/": [
-"a2fd44c3e18d85f9",
-"2026-12-04"
+"d4e19e18edfc4e50",
+"2026-12-20"
 ],
 "/players/sherman-williams/": [
-"ff0b9f60d6062e58",
-"2026-12-04"
+"97dde608f1826289",
+"2026-12-20"
 ],
 "/players/simeon-castille/": [
-"cb1237a257ca97d4",
-"2026-12-04"
+"084d8ddc1e771316",
+"2026-12-20"
 ],
 "/players/siran-stacy/": [
-"8a3cea1ae0308ab6",
-"2026-12-04"
+"3e998101521194c8",
+"2026-12-20"
 ],
 "/players/steve-higginbotham/": [
-"1016fa74abb0ce07",
-"2026-12-04"
+"6f036b1ec7ba6b4b",
+"2026-12-20"
 ],
 "/players/t-j-yeldon/": [
-"f73e1d1f73072a37",
-"2026-12-04"
+"658f1cf9fd25ed5f",
+"2026-12-20"
 ],
 "/players/tim-williams/": [
-"26ce6d1910753634",
-"2026-12-04"
+"47b8ba471857f43d",
+"2026-12-20"
 ],
 "/players/tom-boyd/": [
-"8b6c90c38e5d4b85",
-"2026-12-04"
+"a1783c541e8c44bd",
+"2026-12-20"
 ],
 "/players/tommy-johnson/": [
-"f218b3eae98dbc87",
-"2026-12-04"
+"47d6c6f087354ecf",
+"2026-12-20"
 ],
 "/players/tony-nathan/": [
-"750170bfc52ef981",
-"2026-12-04"
+"5f7840e7ba61da12",
+"2026-12-20"
 ],
 "/players/trent-richardson/": [
-"e576de88877a89fb",
-"2026-12-04"
+"02221d5b33aee8be",
+"2026-12-20"
 ],
 "/players/tua-tagovailoa/": [
-"0be237c1e2371592",
-"2026-12-04"
+"022fb8121b93cf16",
+"2026-12-20"
 ],
 "/players/ty-simpson/": [
-"7c56e721a67111ce",
-"2026-12-04"
+"9750b2617343f2cd",
+"2026-12-20"
 ],
 "/players/van-tiffin/": [
-"90307238427d97b6",
-"2026-12-04"
+"f66353c2ac87f503",
+"2026-12-20"
 ],
 "/players/wallace-gilberry/": [
-"67ea16ccb204969a",
-"2026-12-04"
+"2e9c0dcbdcd3e244",
+"2026-12-20"
 ],
 "/players/wayne-davis/": [
-"2e064df9b40bdca8",
-"2026-12-04"
+"bcb24638b2fce4b2",
+"2026-12-20"
 ],
 "/players/will-anderson-jr/": [
-"bdde5a99945df649",
-"2026-12-04"
+"7769973d424b5e86",
+"2026-12-20"
 ],
 "/players/will-reichard/": [
-"3eecbadc2aadecab",
-"2026-12-04"
+"9b2cdcb904a15f7a",
+"2026-12-20"
 ],
 "/players/woodrow-lowe/": [
-"a04241ae18f7d7e6",
-"2026-12-04"
+"722e795d35d9d31a",
+"2026-12-20"
 ],
 "/records/": [
-"33234292660ee44f",
-"2026-12-13"
+"a80ef2bcf5e8cc3f",
+"2026-12-20"
 ],
 "/seasons/": [
-"955d9d443b2d2684",
-"2026-12-04"
+"4f936ba42368ed09",
+"2026-12-20"
 ],
 "/seasons/1892/": [
 "851c0d58a92a5d2f",
@@ -1224,8 +1224,8 @@
 "2026-12-04"
 ],
 "/seasons/1908/": [
-"08a2486fe900b3b8",
-"2026-12-04"
+"d6b6b9b7cf2edca7",
+"2026-12-20"
 ],
 "/seasons/1909/": [
 "9d7bce3f32368c26",
@@ -1512,20 +1512,20 @@
 "2026-12-04"
 ],
 "/seasons/1982/": [
-"396a081ee946c912",
-"2026-12-04"
+"02325db5d9402026",
+"2026-12-20"
 ],
 "/seasons/1983/": [
 "b151fa4d3d2b6f39",
 "2026-12-04"
 ],
 "/seasons/1984/": [
-"2348f414cf0bc326",
-"2026-12-04"
+"58b588d75a71b72f",
+"2026-12-20"
 ],
 "/seasons/1985/": [
-"288c7a9ffa8a7c25",
-"2026-12-04"
+"199cc9e6fa797b09",
+"2026-12-20"
 ],
 "/seasons/1986/": [
 "428036380d1e9686",
@@ -1544,8 +1544,8 @@
 "2026-12-04"
 ],
 "/seasons/1990/": [
-"3780951a09929110",
-"2026-12-04"
+"edcb6a16ed06c1e3",
+"2026-12-20"
 ],
 "/seasons/1991/": [
 "ebb765df837b6cce",
@@ -1664,32 +1664,32 @@
 "2026-12-04"
 ],
 "/seasons/2020/": [
-"99254dcd62619d5a",
-"2026-12-04"
+"3bc9f846f81b7d92",
+"2026-12-20"
 ],
 "/seasons/2021/": [
-"8126cd0b7247ff45",
-"2026-12-04"
+"0cd2d5134d313feb",
+"2026-12-20"
 ],
 "/seasons/2022/": [
-"23f4729cf9a92889",
-"2026-12-04"
+"e43e565b1631361d",
+"2026-12-20"
 ],
 "/seasons/2023/": [
-"d5930e798b89fc45",
-"2026-12-04"
+"2ea336520e46555d",
+"2026-12-20"
 ],
 "/seasons/2024/": [
-"326e556c10d057fc",
-"2026-12-04"
+"9a41ada6d4eb4fa8",
+"2026-12-20"
 ],
 "/seasons/2025/": [
-"7c4418cc5184ba3f",
-"2026-12-04"
+"c7d0f32a75f9d04d",
+"2026-12-20"
 ],
 "/seasons/2026/": [
-"db9dc2251b34ba6d",
-"2026-12-13"
+"25062d34dcfeafe3",
+"2026-12-20"
 ],
 "/sec-championships/": [
 "7ce42b4b1eaede98",
@@ -1748,12 +1748,12 @@
 "2026-12-04"
 ],
 "/trivia/": [
-"9bea11e3dc4db103",
-"2026-12-04"
+"26a85e5c207056b0",
+"2026-12-20"
 ],
 "/vs/": [
-"5d15c3d517ebd8bd",
-"2026-12-04"
+"a467633806f69062",
+"2026-12-20"
 ],
 "/vs/alabama-southern/": [
 "4d674cc13774792b",
@@ -1832,8 +1832,8 @@
 "2026-12-04"
 ],
 "/vs/centre/": [
-"fc25b3a3155d6199",
-"2026-12-04"
+"cb9fd803c704347a",
+"2026-12-20"
 ],
 "/vs/charleston-southern/": [
 "1374f9da1fbe3e80",
@@ -1844,8 +1844,8 @@
 "2026-12-04"
 ],
 "/vs/cincinnati/": [
-"bb6f26950530669d",
-"2026-12-04"
+"78eb836c5035864e",
+"2026-12-20"
 ],
 "/vs/citadel/": [
 "1670ea752c084411",
@@ -1864,8 +1864,8 @@
 "2026-12-04"
 ],
 "/vs/cumberland/": [
-"49b54833fdf5d7ba",
-"2026-12-04"
+"3a9d4ed4e4730dfe",
+"2026-12-20"
 ],
 "/vs/davidson/": [
 "a504ddb1a5576a14",
@@ -1884,8 +1884,8 @@
 "2026-12-04"
 ],
 "/vs/east-carolina/": [
-"b54f2092d19691b6",
-"2026-12-04"
+"1d4fe865406a9ac3",
+"2026-12-20"
 ],
 "/vs/eastern-illinois/": [
 "039fbe5b59ad6382",
@@ -1944,8 +1944,8 @@
 "2026-12-04"
 ],
 "/vs/haskell/": [
-"b71fa4f18b958648",
-"2026-12-04"
+"d50045d1fdd21b1f",
+"2026-12-20"
 ],
 "/vs/hawaii/": [
 "b664ba86ad72df29",
@@ -2020,8 +2020,8 @@
 "2026-12-04"
 ],
 "/vs/maryville/": [
-"be2b0193d98a9eb1",
-"2026-12-04"
+"015001860a81ad23",
+"2026-12-20"
 ],
 "/vs/memphis/": [
 "4ec590a1d14b74a8",
@@ -2072,8 +2072,8 @@
 "2026-12-04"
 ],
 "/vs/nashville/": [
-"bf0d7328afb2a3e6",
-"2026-12-04"
+"583d926c09ca2392",
+"2026-12-20"
 ],
 "/vs/nc-state/": [
 "865339e8be25c6c7",
@@ -2140,8 +2140,8 @@
 "2026-12-04"
 ],
 "/vs/pensacola-a-c/": [
-"3eccadc44a5e5789",
-"2026-12-04"
+"e74a7e77802973ec",
+"2026-12-20"
 ],
 "/vs/pensacola-nas/": [
 "caf1528517f61005",
@@ -2216,8 +2216,8 @@
 "2026-12-04"
 ],
 "/vs/taylor-school/": [
-"05bcdae098607ddc",
-"2026-12-04"
+"49776d5fc9e3ea78",
+"2026-12-20"
 ],
 "/vs/tcu/": [
 "9c6866f417b559c7",
@@ -2264,8 +2264,8 @@
 "2026-12-04"
 ],
 "/vs/union-tennessee/": [
-"1b43443a966c15ca",
-"2026-12-04"
+"373370577d53c521",
+"2026-12-20"
 ],
 "/vs/usc/": [
 "2100b5805e573ddc",
@@ -2320,8 +2320,8 @@
 "2026-12-04"
 ],
 "/vs/wetumpka/": [
-"5fecb901ec46cb69",
-"2026-12-04"
+"cca7957509dc9d36",
+"2026-12-20"
 ],
 "/vs/wichita-state/": [
 "b801dc382bd2b13b",
